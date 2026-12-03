@@ -1,0 +1,74 @@
+name: Monthly data update
+
+on:
+  schedule:
+    # 每月 2 日 03:00（北京时间）；UTC 1 日 19:00
+    - cron: '0 19 1 * *'
+  workflow_dispatch:
+    inputs:
+      skip_fleet:
+        description: 跳过车队更新（只跑线路 + 构建）
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Restore zone01 cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache/zone01
+          key: zone01-cache-${{ github.run_id }}
+          restore-keys: zone01-cache-
+
+      - name: Update routes
+        run: node tools/update.mjs routes
+
+      - name: Update fleet
+        if: ${{ !inputs.skip_fleet }}
+        run: |
+          if [ -d data/cache/zone01/raw ]; then
+            node tools/update.mjs fleet:add
+          else
+            node tools/update.mjs fleet:full
+          fi
+
+      - name: Build and verify
+        run: |
+          node tools/update.mjs build
+          mkdir -p www
+          cp index.html www/index.html
+
+      - name: Save zone01 cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache/zone01
+          key: zone01-cache-${{ github.run_id }}
+
+      - name: Commit changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo '没有变更，跳过提交'
+          else
+            git commit -m "chore: data update $(date -u +%Y%m%d)"
+            git push
+          fi

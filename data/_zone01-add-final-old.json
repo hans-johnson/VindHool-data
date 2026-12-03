@@ -1,0 +1,101 @@
+{
+ "2822": {
+  "zhid": "H29349",
+  "plate": "2-DFE-588",
+  "body": "VDL Bus & Coach Citea SLFA Hybrid",
+  "chassis": "VDL Bus & Coach SLFA180.x",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2023-03-27",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H29349"
+ },
+ "3185": {
+  "zhid": "H31106",
+  "plate": "",
+  "body": "Iveco E-Way 18",
+  "chassis": "Heuliez",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31106"
+ },
+ "3186": {
+  "zhid": "H31107",
+  "plate": "",
+  "body": "Iveco E-Way 18",
+  "chassis": "Heuliez",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31107"
+ },
+ "3192": {
+  "zhid": "H31113",
+  "plate": "",
+  "body": "Iveco E-Way 18",
+  "chassis": "Heuliez",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31113"
+ },
+ "3264": {
+  "zhid": "H31185",
+  "plate": "",
+  "body": "Iveco E-Way 18",
+  "chassis": "Heuliez",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31185"
+ },
+ "3508": {
+  "zhid": "H31379",
+  "plate": "",
+  "body": "BYD B12.b",
+  "chassis": "BYD B12E3",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31379"
+ },
+ "3588": {
+  "zhid": "H31459",
+  "plate": "",
+  "body": "BYD B12.b",
+  "chassis": "BYD B12E3",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31459"
+ },
+ "3598": {
+  "zhid": "H31469",
+  "plate": "",
+  "body": "BYD B12.b",
+  "chassis": "BYD B12E3",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31469"
+ },
+ "5383": {
+  "zhid": "H17402",
+  "plate": "1-YDH-761",
+  "body": "Jonckheere ProCity",
+  "chassis": "Jonckheere PLF69-175",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2020-07-27",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H17402"
+ }
+}

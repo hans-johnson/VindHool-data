@@ -1,0 +1,253 @@
+待补 289 台，运营商白名单 126 个，间隔 1600ms
+[1/289] 656           ✓ Van Hool 409            6153.P     De Lijn     1991-07-01  → (新车型，待归一见报告)
+[2/289] 2013          × 未命中
+[3/289] 2082          ✓ VDL Bus & Coach Citea SLE1-RBU-042  De Lijn     2016-11-08  → VDL Citea 2 SLE / SLE
+[4/289] 2085          ✓ VDL Bus & Coach Citea SLE1-SDF-484  De Lijn     2017-04-13  → VDL Citea 2 SLE / SLE
+[5/289] 2101          ✓ VDL Bus & Coach Citea SLE1-SNP-616  De Lijn     2017-06-15  → VDL Citea 2 SLE / SLE
+[6/289] 2110          ✓ VDL Bus & Coach Citea SLE1-SRH-055  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[7/289] 2114          ✓ VDL Bus & Coach Citea SLE1-SRH-152  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[8/289] 2115          ✓ VDL Bus & Coach Citea SLE1-SRH-179  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[9/289] 2120          ✓ VDL Bus & Coach Citea SLE1-SRH-680  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[10/289] 2121         ✓ VDL Bus & Coach Citea SLE1-SRH-710  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[11/289] 2125         ✓ VDL Bus & Coach Citea SLE1-SRH-744  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[12/289] 2127         ✓ VDL Bus & Coach Citea SLE1-SRH-756  De Lijn     2017-06-27  → VDL Citea 2 SLE / SLE
+[13/289] 2143         ✓ VDL Bus & Coach Citea SLE1-STC-682  De Lijn     2017-07-10  → VDL Citea 2 SLE / SLE
+[14/289] 2144         ✓ VDL Bus & Coach Citea SLE1-RPD-095  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[15/289] 2147         ✓ VDL Bus & Coach Citea SLE1-RPD-085  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[16/289] 2148         ✓ VDL Bus & Coach Citea SLE1-RPD-115  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[17/289] 2150         ✓ VDL Bus & Coach Citea SLE1-RPD-111  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[18/289] 2151         ✓ VDL Bus & Coach Citea SLE1-RPD-103  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[19/289] 2152         ✓ VDL Bus & Coach Citea SLE1-RPD-108  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[20/289] 2155         ✓ VDL Bus & Coach Citea SLE1-RPD-180  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[21/289] 2156         ✓ VDL Bus & Coach Citea SLE1-RPD-149  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[22/289] 2157         ✓ VDL Bus & Coach Citea SLE1-RPD-128  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[23/289] 2158         ✓ VDL Bus & Coach Citea SLE1-RPD-126  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[24/289] 2159         ✓ VDL Bus & Coach Citea SLE1-RPD-122  De Lijn     2017-02-02  → VDL Citea 2 SLE / SLE
+[25/289] 2161         ✓ VDL Bus & Coach Citea SLE1-SGU-149  De Lijn     2017-05-10  → VDL Citea 2 SLE / SLE
+[26/289] 2163         ✓ VDL Bus & Coach Citea SLE1-SGU-153  De Lijn     2017-05-10  → VDL Citea 2 SLE / SLE
+[27/289] 2179         ✓ VDL Bus & Coach Citea SLE1-SYH-764  De Lijn     2017-08-18  → VDL Citea 2 SLE / SLE
+[28/289] 2188         ✓ Van Hool newAG300       1-PCJ-668  De Lijn     2016-06-03  → Van Hool AG300 / AG300
+[29/289] 2189         ✓ Van Hool newAG300       1-PCJ-171  De Lijn     2016-06-03  → Van Hool AG300 / AG300
+[30/289] 2191         ✓ Van Hool newAG300       1-PCJ-228  De Lijn     2016-06-03  → Van Hool AG300 / AG300
+[31/289] 2192         ✓ Van Hool newAG300       1-PCJ-259  De Lijn     2016-06-03  → Van Hool AG300 / AG300
+[32/289] 2214         ✓ Van Hool newAG300       1-PDC-427  De Lijn     2016-06-08  → Van Hool AG300 / AG300
+[33/289] 2236         ✓ VDL Bus & Coach Citea SLE Hybrid1-VDX-150  De Lijn     2018-10-08  → VDL Citea 2 SLE H / SLE
+[34/289] 2263         ✓ VDL Bus & Coach Citea SLE Hybrid1-VTC-890  De Lijn     2019-02-21  → VDL Citea 2 SLE H / SLE
+[35/289] 2285         ✓ VDL Bus & Coach Citea SLE Hybrid1-VGQ-153  De Lijn     2018-11-06  → VDL Citea 2 SLE H / SLE
+[36/289] 2298         ✓ VDL Bus & Coach Citea SLE1-UCN-142  De Lijn     2018-03-29  → VDL Citea 2 SLE / SLE
+[37/289] 2302         ✓ VDL Bus & Coach Citea SLE1-UCN-218  De Lijn     2018-03-29  → VDL Citea 2 SLE / SLE
+[38/289] 2314         ✓ VDL Bus & Coach Citea SLE1-UDD-854  De Lijn     2018-04-05  → VDL Citea 2 SLE / SLE
+[39/289] 2329         ✓ VDL Bus & Coach Citea SLE1-UDZ-549  De Lijn     2018-04-12  → VDL Citea 2 SLE / SLE
+[40/289] 2369         ✓ VDL Bus & Coach Citea SLE Hybrid1-WLS-710  De Lijn     2019-07-04  → VDL Citea 2 SLE H / SLE
+[41/289] 2378         ✓ VDL Bus & Coach Citea SLE Hybrid1-WLT-568  De Lijn     2019-07-04  → VDL Citea 2 SLE H / SLE
+[42/289] 2822         ✓ VDL Bus & Coach Citea SLFA Hybrid2-DFE-588  De Lijn     2023-03-27  → VDL Citea 2 SLFA180 H / SLFA
+[43/289] 3185         ✓ Iveco E-Way 18          无牌         De Lijn     2026-01-01  → IVECO E-Way 18 / Ewy
+[44/289] 3186         ✓ Iveco E-Way 18          无牌         De Lijn     2026-01-01  → IVECO E-Way 18 / Ewy
+[45/289] 3192         ✓ Iveco E-Way 18          无牌         De Lijn     2026-01-01  → IVECO E-Way 18 / Ewy
+[46/289] 3264         ✓ Iveco E-Way 18          无牌         De Lijn     2026-01-01  → IVECO E-Way 18 / Ewy
+[47/289] 3508         ✓ BYD B12.b               无牌         De Lijn     2026-01-01  → BYD B12 / B12
+[48/289] 4100         × 同号车辆已退役（2019-03-25）
+[49/289] 4229         ✓ Van Hool A330K          HMP-285    De Lijn     2002-10-10  → (新车型，待归一见报告)
+[50/289] 4244         ✓ Van Hool newA308        HMM-562    De Lijn     2003-01-09  → (新车型，待归一见报告)
+[51/289] 4246         ✓ Van Hool newA308        HMP-293    De Lijn     2003-01-09  → (新车型，待归一见报告)
+[52/289] 4247         ✓ Van Hool newA308        HMP-289    De Lijn     2003-01-16  → (新车型，待归一见报告)
+[53/289] 4261         ✓ Van Hool newA308        HWL-616    De Lijn     2003-02-04  → (新车型，待归一见报告)
+[54/289] 4265         ✓ Van Hool newA308        HYQ-474    De Lijn     2003-02-18  → (新车型，待归一见报告)
+[55/289] 4305         × 同号车辆已退役（2026-10-28）
+[56/289] 4471         × 未命中
+[57/289] 4491         × 未命中
+[58/289] 4520         ✓ Mercedes-Benz (aanp. Joost) SprinterNIJ-723    De Lijn     2003-12-17  → (新车型，待归一见报告)
+[59/289] 4534         × 同号车辆已退役（2026-10-28）
+[60/289] 4618         ✓ Van Hool newAG300       RMK-666    De Lijn     2004-07-27  → Van Hool AG300 / AG300
+[61/289] 4623         ✓ Van Hool newAG300       ABB-184    De Lijn     2004-09-06  → Van Hool AG300 / AG300
+[62/289] 4624         ✓ Van Hool newAG300       0198.P     De Lijn     2004-09-09  → Van Hool AG300 / AG300
+[63/289] 4670         ✓ Van Hool newA309        SJQ-572    De Lijn     2004-11-29  → Van Hool A309 / A309
+[64/289] 4684         ✓ Van Hool newA309        SVD-117    De Lijn     2005-01-20  → Van Hool A309 / A309
+[65/289] 4722         ✓ Van Hool newAG300       PDQ-812    De Lijn     2004-03-17  → Van Hool AG300 / AG300
+[66/289] 4731         ✓ Van Hool newAG300       PDQ-762    De Lijn     2004-03-25  → Van Hool AG300 / AG300
+[67/289] 4734         ✓ Van Hool newAG300       PDQ-756    De Lijn     2004-04-06  → Van Hool AG300 / AG300
+[68/289] 4737         ✓ Van Hool newAG300       PDQ-751    De Lijn     2004-04-08  → Van Hool AG300 / AG300
+[69/289] 4745         ✓ Van Hool newAG300       1-JPX-059  De Lijn     2015-02-04  → Van Hool AG300 / AG300
+[70/289] 4746         ✓ Van Hool newAG300       PIY-769    De Lijn     2004-04-27  → Van Hool AG300 / AG300
+[71/289] 4749         ✓ Van Hool newAG300       PIY-763    De Lijn     2004-04-29  → Van Hool AG300 / AG300
+[72/289] 4757         ✓ Van Hool newAG300       PIY-752    De Lijn     2004-05-06  → Van Hool AG300 / AG300
+[73/289] 4761         ✓ Van Hool newAG300       PIY-745    De Lijn     2004-05-11  → Van Hool AG300 / AG300
+[74/289] 4767         ✓ Van Hool newAG300       PIY-734    De Lijn     2004-05-25  → Van Hool AG300 / AG300
+[75/289] 4771         ✓ Van Hool newAG300       PQJ-314    De Lijn     2004-05-28  → Van Hool AG300 / AG300
+[76/289] 4776         ✓ Van Hool newAG300       PQJ-309    De Lijn     2004-06-02  → Van Hool AG300 / AG300
+[77/289] 4778         ✓ Van Hool newAG300       PQJ-306    De Lijn     2004-06-03  → Van Hool AG300 / AG300
+[78/289] 4785         ✓ Van Hool newAG300       1999.P     De Lijn     2004-06-08  → Van Hool AG300 / AG300
+[79/289] 4788         ✓ Van Hool newAG300       0751.P     De Lijn     2004-06-09  → Van Hool AG300 / AG300
+[80/289] 4789         ✓ Van Hool newAG300       1946.P     De Lijn     2004-06-10  → Van Hool AG300 / AG300
+[81/289] 4790         ✓ Van Hool newAG300       439.P.7    De Lijn     2004-06-10  → Van Hool AG300 / AG300
+[82/289] 4791         ✓ Van Hool newAG300       ABB-359    De Lijn     2004-06-10  → Van Hool AG300 / AG300
+[83/289] 4795         ✓ Van Hool newAG300       ANL-034    De Lijn     2004-06-14  → Van Hool AG300 / AG300
+[84/289] 4805         ✓ Van Hool newAG300       PVW-220    De Lijn     2004-06-21  → Van Hool AG300 / AG300
+[85/289] 4825         ✓ Van Hool newAG300       RML-203    De Lijn     2004-07-06  → Van Hool AG300 / AG300
+[86/289] 4834         ✓ Van Hool newAG300       RML-227    De Lijn     2004-07-14  → Van Hool AG300 / AG300
+[87/289] 4940         ✓ Jonckheere Transit 2000 GVRW-853    De Lijn     2006-11-22  → Jonckheere Transit 2000 G / Jon
+[88/289] 4943         ✓ Jonckheere Transit 2000 GVRW-857    De Lijn     2006-11-14  → Jonckheere Transit 2000 G / Jon
+[89/289] 4944         ✓ Jonckheere Transit 2000 GVRW-859    De Lijn     2006-11-28  → Jonckheere Transit 2000 G / Jon
+[90/289] 4948         ✓ Jonckheere Transit 2000 GVRW-864    De Lijn     2006-12-08  → Jonckheere Transit 2000 G / Jon
+[91/289] 4949         ✓ Jonckheere Transit 2000 GVRW-870    De Lijn     2006-12-05  → Jonckheere Transit 2000 G / Jon
+[92/289] 4950         ✓ Jonckheere Transit 2000 GVRW-875    De Lijn     2006-12-05  → Jonckheere Transit 2000 G / Jon
+[93/289] 4954         ✓ Jonckheere Transit 2000 GVRW-050    De Lijn     2006-12-20  → Jonckheere Transit 2000 G / Jon
+[94/289] 4955         ✓ Jonckheere Transit 2000 GVRW-052    De Lijn     2006-12-22  → Jonckheere Transit 2000 G / Jon
+[95/289] 4963         ✓ Jonckheere Transit 2000 GVRW-126    De Lijn     2007-05-24  → Jonckheere Transit 2000 G / Jon
+[96/289] 5120         ✓ Jonckheere Transit 2000 XUE-227    De Lijn     2007-10-26  → Jonckheere Transit 2000 / Jon
+[97/289] 5121         ✓ Jonckheere Transit 2000 XUE-224    De Lijn     2007-10-26  → Jonckheere Transit 2000 / Jon
+[98/289] 5122         ✓ Jonckheere Transit 2000 XUE-222    De Lijn     2007-10-26  → Jonckheere Transit 2000 / Jon
+[99/289] (74)01       ✓ Van Hool AG280T         HCA-219    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[100/289] (74)02      ✓ Van Hool AG280T         SMK-702    De Lijn     2005-11-07  → (新车型，待归一见报告)
+[101/289] (74)03      ✓ Van Hool AG280T         HFV-440    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[102/289] (74)04      ✓ Van Hool AG280T         HFV-449    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[103/289] (74)05      ✓ Van Hool AG280T         HFV-448    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[104/289] (74)06      ✓ Van Hool AG280T         HFV-446    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[105/289] (74)08      ✓ Van Hool AG280T         HFV-447    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[106/289] (74)10      ✓ Van Hool AG280T         HFV-444    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[107/289] (74)09      ✓ Van Hool AG280T         HFV-445    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[108/289] (74)11      × 未命中
+[109/289] (74)12      ✓ Van Hool AG280T         HFV-442    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[110/289] (74)13      ✓ Van Hool AG280T         HFV-441    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[111/289] (74)14      ✓ Van Hool AG280T         HFV-363    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[112/289] (74)15      ✓ Van Hool AG280T         HFV-365    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[113/289] (74)17      ✓ Van Hool AG280T         HFA-307    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[114/289] (74)18      ✓ Van Hool AG280T         HFA-272    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[115/289] (74)19      ✓ Van Hool AG280T         HFA-102    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[116/289] (74)20      ✓ Van Hool AG280T         HFA-087    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[117/289] (74)16      ✓ Van Hool AG280T         HFA-482    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[118/289] (74)07      ✓ Van Hool AG280T         HFV-439    De Lijn     1991-07-01  → (新车型，待归一见报告)
+[119/289] 2205        ✓ Van Hool newAG300       1-PDC-172  De Lijn     2016-06-08  → Van Hool AG300 / AG300
+[120/289] 2231        ✓ VDL Bus & Coach Citea SLE Hybrid1-VDX-084  De Lijn     2018-10-08  → VDL Citea 2 SLE H / SLE
+[121/289] 2232        ✓ VDL Bus & Coach Citea SLE Hybrid1-VDX-099  De Lijn     2018-10-08  → VDL Citea 2 SLE H / SLE
+[122/289] 2233        ✓ VDL Bus & Coach Citea SLE Hybrid1-VDX-113  De Lijn     2018-10-08  → VDL Citea 2 SLE H / SLE
+[123/289] 2283        ✓ VDL Bus & Coach Citea SLE Hybrid1-WAK-146  De Lijn     2019-04-23  → VDL Citea 2 SLE H / SLE
+[124/289] 2288        ✓ VDL Bus & Coach Citea SLE Hybrid1-VGQ-168  De Lijn     2018-11-06  → VDL Citea 2 SLE H / SLE
+[125/289] 2331        ✓ VDL Bus & Coach Citea SLE1-UDZ-571  De Lijn     2018-04-12  → VDL Citea 2 SLE / SLE
+[126/289] 2343        ✓ VDL Bus & Coach Citea SLE1-UEW-478  De Lijn     2018-04-19  → VDL Citea 2 SLE / SLE
+[127/289] 2415        ✓ VDL Bus & Coach Citea SLE Hybrid1-WHS-931  De Lijn     2019-06-11  → VDL Citea 2 SLE H / SLE
+[128/289] 2420        ✓ VDL Bus & Coach Citea SLE Hybrid1-WKW-469  De Lijn     2019-06-27  → VDL Citea 2 SLE H / SLE
+[129/289] 3588        ✓ BYD B12.b               无牌         De Lijn     2026-01-01  → BYD B12 / B12
+[130/289] 3598        ✓ BYD B12.b               无牌         De Lijn     2026-01-01  → BYD B12 / B12
+[131/289] 3853        × 同号车辆已退役（2021-12-31）
+[132/289] 3860        × 未命中
+[133/289] 3863        ✓ Jonckheere Transit 2000 1077.P     De Lijn     2000-10-31  → Jonckheere Transit 2000 / Jon
+[134/289] 3895        × 同号车辆已退役（2019-08-29）
+[135/289] 3901        × 同号车辆已退役（2019-05-13）
+[136/289] 3905        × 未命中
+[137/289] 3906        × 未命中
+[138/289] 3912        × 同号车辆已退役（2019-03-18）
+[139/289] 3913        × 同号车辆已退役（2021-05-31）
+[140/289] 3943        × 同号车辆已退役（2020-07-09）
+[141/289] 3956        × 同号车辆已退役（2019-03-18）
+[142/289] 3959        × 同号车辆已退役（2019-03-18）
+[143/289] 4001        ✓ Jonckheere Transit 2000 G1-FWC-018  De Lijn     2013-11-14  → Jonckheere Transit 2000 G / Jon
+[144/289] 4080        × 未命中
+[145/289] 4104        × 同号车辆已退役（2019-07-08）
+[146/289] 4105        × 同号车辆已退役（2019-03-25）
+[147/289] 4202        ✓ Van Hool A360K          JIE-817    De Lijn     2003-07-03  → (新车型，待归一见报告)
+[148/289] 4205        ✓ Van Hool A360K          JIE-810    De Lijn     2003-07-08  → (新车型，待归一见报告)
+[149/289] 4207        ✓ Van Hool A360K          JIE-803    De Lijn     2003-07-18  → (新车型，待归一见报告)
+[150/289] 4222        ✓ Van Hool A360K          JIQ-301    De Lijn     2003-09-03  → (新车型，待归一见报告)
+[151/289] 4228        ✓ Van Hool A330K          HMP-286    De Lijn     2002-10-07  → (新车型，待归一见报告)
+[152/289] 4231        ✓ Van Hool A330K          HMP-270    De Lijn     2002-10-16  → (新车型，待归一见报告)
+[153/289] 4237        ✓ Van Hool A330K          HWQ-951    De Lijn     2002-11-04  → (新车型，待归一见报告)
+[154/289] 4238        ✓ Van Hool A330K          1-NUR-560  De Lijn     2016-04-29  → (新车型，待归一见报告)
+[155/289] 4278        × 同号车辆已退役（2021-06-01）
+[156/289] 4283        ✓ Van Hool AG500          ETE-045    De Lijn     2003-06-06  → (新车型，待归一见报告)
+[157/289] 4345        × 同号车辆已退役（2022-02-01）
+[158/289] 4349        ✓ Van Hool newA360        471.P.0    De Lijn     2003-12-18  → Van Hool A360 / A360
+[159/289] 4354        × 同号车辆已退役（2025-01-23）
+[160/289] 4368        ✓ Van Hool newA360        ABB-159    De Lijn     2008-12-16  → Van Hool A360 / A360
+[161/289] 4371        ✓ Van Hool newA360        NMD-364    De Lijn     2004-02-13  → Van Hool A360 / A360
+[162/289] 4375        ✓ Van Hool newA360        NMD-356    De Lijn     2004-02-25  → Van Hool A360 / A360
+[163/289] 4378        × 同号车辆已退役（2025-03-12）
+[164/289] 4379        ✓ Van Hool newA360        NMD-350    De Lijn     2004-03-08  → Van Hool A360 / A360
+[165/289] 4563        ✓ Jonckheere Transit 2000 SZH-446    De Lijn     2005-04-13  → Jonckheere Transit 2000 / Jon
+[166/289] 4573        ✓ Jonckheere Transit 2000 AAZ-396    De Lijn     2005-04-15  → Jonckheere Transit 2000 / Jon
+[167/289] 4579        ✓ Jonckheere Transit 2000 0842.P     De Lijn     2005-04-22  → Jonckheere Transit 2000 / Jon
+[168/289] 4595        ✓ Jonckheere Transit 2000 1778.P     De Lijn     2005-05-11  → Jonckheere Transit 2000 / Jon
+[169/289] 4600        ✓ Jonckheere Transit 2000 ABB-057    De Lijn     2005-05-19  → Jonckheere Transit 2000 / Jon
+[170/289] 4601        ✓ Jonckheere Transit 2000 1123.P     De Lijn     2005-05-19  → Jonckheere Transit 2000 / Jon
+[171/289] 4651        ✓ Van Hool newAG300       1-FJT-045  De Lijn     2013-07-18  → Van Hool AG300 / AG300
+[172/289] 4665        ✓ Van Hool newA309        SDQ-744    De Lijn     2004-11-18  → Van Hool A309 / A309
+[173/289] 4666        ✓ Van Hool newA309        SJQ-904    De Lijn     2004-11-10  → Van Hool A309 / A309
+[174/289] 4667        ✓ Van Hool newA309        1-EXL-431  De Lijn     2013-04-15  → Van Hool A309 / A309
+[175/289] 4669        ✓ Van Hool newA309        SDQ-742    De Lijn     2004-11-29  → Van Hool A309 / A309
+[176/289] 4674        ✓ Van Hool newA309        SJQ-584    De Lijn     2004-12-07  → Van Hool A309 / A309
+[177/289] 4675        ✓ Van Hool newA309        SJQ-586    De Lijn     2004-12-15  → Van Hool A309 / A309
+[178/289] 4678        ✓ Van Hool newA309        ETE-063    De Lijn     2004-12-22  → Van Hool A309 / A309
+[179/289] 4679        ✓ Van Hool newA309        DPZ-991    De Lijn     2004-12-22  → Van Hool A309 / A309
+[180/289] 4715        ✓ Van Hool newAG300       PAQ-133    De Lijn     2004-03-05  → Van Hool AG300 / AG300
+[181/289] 4720        ✓ Van Hool newAG300       PDQ-820    De Lijn     2004-03-16  → Van Hool AG300 / AG300
+[182/289] 4775        ✓ Van Hool newAG300       PVI-326    De Lijn     2004-06-02  → Van Hool AG300 / AG300
+[183/289] 4787        ✓ Van Hool newAG300       ABB-150    De Lijn     2004-06-09  → Van Hool AG300 / AG300
+[184/289] 4840        × 同号车辆已退役（2026-10-28）
+[185/289] 4841        ✓ Jonckheere Transit 2000 VNP-297    De Lijn     2006-09-27  → Jonckheere Transit 2000 / Jon
+[186/289] 4847        ✓ Jonckheere Transit 2000 VTH-915    De Lijn     2006-11-07  → Jonckheere Transit 2000 / Jon
+[187/289] 4860        ✓ Jonckheere Transit 2000 VVE-376    De Lijn     2006-11-23  → Jonckheere Transit 2000 / Jon
+[188/289] 4863        ✓ Jonckheere Transit 2000 VVE-383    De Lijn     2006-11-24  → Jonckheere Transit 2000 / Jon
+[189/289] 4867        ✓ Jonckheere Transit 2000 VVE-391    De Lijn     2007-03-06  → Jonckheere Transit 2000 / Jon
+[190/289] 4868        × 同号车辆已退役（2026-10-28）
+[191/289] 4869        × 同号车辆已退役（2026-10-28）
+[192/289] 4870        ✓ Jonckheere Transit 2000 VXP-691    De Lijn     2007-03-09  → Jonckheere Transit 2000 / Jon
+[193/289] 4872        ✓ Jonckheere Transit 2000 1-HPB-051  De Lijn     2014-09-02  → Jonckheere Transit 2000 / Jon
+[194/289] 4873        ✓ Jonckheere Transit 2000 VXP-734    De Lijn     2007-03-09  → Jonckheere Transit 2000 / Jon
+[195/289] 4892        ✓ Van Hool newA330        1-PLZ-004  De Lijn     2016-08-08  → Van Hool A330 / A330
+[196/289] 4969        ✓ Van Hool newA309        PPV-436    De Lijn     2006-11-15  → Van Hool A309 / A309
+[197/289] 4970        ✓ Van Hool newA309        PPJ-252    De Lijn     2006-11-28  → Van Hool A309 / A309
+[198/289] 4972        ✓ Van Hool newA309        VMK-701    De Lijn     2006-11-30  → Van Hool A309 / A309
+[199/289] 4974        ✓ Van Hool newA309        VMK-713    De Lijn     2006-12-05  → Van Hool A309 / A309
+[200/289] 4978        ✓ Van Hool newA309        VMK-727    De Lijn     2006-12-08  → Van Hool A309 / A309
+[201/289] 4980        ✓ Jonckheere Transit 2000 467.P.6    De Lijn     2007-07-13  → Jonckheere Transit 2000 / Jon
+[202/289] 4985        × 未命中
+[203/289] 4986        ✓ Jonckheere Transit 2000 AGL-863    De Lijn     2007-07-05  → Jonckheere Transit 2000 / Jon
+[204/289] 4991        ✓ Jonckheere Transit 2000 1650.P     De Lijn     2007-07-10  → Jonckheere Transit 2000 / Jon
+[205/289] 5009        ✓ Jonckheere Transit 2000 XPG-954    De Lijn     2007-09-04  → Jonckheere Transit 2000 / Jon
+[206/289] 5011        ✓ Jonckheere Transit 2000 XPG-953    De Lijn     2007-09-04  → Jonckheere Transit 2000 / Jon
+[207/289] 5015        × 同号车辆已退役（1992-03-16）
+[208/289] 5042        ✓ Van Hool newAG300       1475.P     De Lijn     2007-07-19  → Van Hool AG300 / AG300
+[209/289] 5054        ✓ Van Hool newAG300       1-WCW-387  De Lijn     2019-04-29  → Van Hool AG300 / AG300
+[210/289] 5059        ✓ Van Hool newAG300       HVB-024    De Lijn     2007-09-26  → Van Hool AG300 / AG300
+[211/289] 5080        ✓ Jonckheere Transit 2000 VXQ-505    De Lijn     2007-04-11  → Jonckheere Transit 2000 / Jon
+[212/289] 5082        × 同号车辆已退役（2026-10-28）
+[213/289] 5105        ✓ Jonckheere Transit 2000 XUF-543    De Lijn     2007-10-04  → Jonckheere Transit 2000 / Jon
+[214/289] 5106        ✓ Jonckheere Transit 2000 XUF-538    De Lijn     2007-10-05  → Jonckheere Transit 2000 / Jon
+[215/289] 5107        ✓ Jonckheere Transit 2000 XHE-216    De Lijn     2007-10-04  → Jonckheere Transit 2000 / Jon
+[216/289] 5108        ✓ Jonckheere Transit 2000 XUE-213    De Lijn     2007-10-10  → Jonckheere Transit 2000 / Jon
+[217/289] 5111        ✓ Jonckheere Transit 2000 XUE-242    De Lijn     2007-10-10  → Jonckheere Transit 2000 / Jon
+[218/289] 5146        ✓ Jonckheere Transit 2000 YKX-920    De Lijn     2008-04-29  → Jonckheere Transit 2000 / Jon
+[219/289] 5149        ✓ Jonckheere Transit 2000 YKX-924    De Lijn     2008-05-08  → Jonckheere Transit 2000 / Jon
+[220/289] 5150        ✓ Jonckheere Transit 2000 1351.P     De Lijn     2008-05-08  → Jonckheere Transit 2000 / Jon
+[221/289] 5153        ✓ Jonckheere Transit 2000 HAL-833    De Lijn     2008-05-09  → Jonckheere Transit 2000 / Jon
+[222/289] 5154        ✓ Jonckheere Transit 2000 GZH-276    De Lijn     2008-05-14  → Jonckheere Transit 2000 / Jon
+[223/289] 5161        ✓ Jonckheere Transit 2000 ABB-010    De Lijn     2008-05-23  → Jonckheere Transit 2000 / Jon
+[224/289] 5179        ✓ Van Hool newAG300       ABB-152    De Lijn     2008-01-25  → Van Hool AG300 / AG300
+[225/289] 5181        ✓ Van Hool newAG300       1-JAA-742  De Lijn     2014-11-13  → Van Hool AG300 / AG300
+[226/289] 5193        ✓ Van Hool newAG300       0656.P     De Lijn     2008-07-24  → Van Hool AG300 / AG300
+[227/289] 5197        ✓ Van Hool newAG300       0440.P     De Lijn     2008-04-08  → Van Hool AG300 / AG300
+[228/289] 5208        ✓ Van Hool newAG300       1-KPZ-367  De Lijn     2015-06-12  → Van Hool AG300 / AG300
+[229/289] 5228        ✓ Van Hool newAG300       YHK-531    De Lijn     2008-06-13  → Van Hool AG300 / AG300
+[230/289] 5298        ✓ Van Hool  newA309       YNH-468    De Lijn     2008-07-09  → Van Hool A309 / A309
+[231/289] 5306        ✓ Van Hool  newA309       YNH-411    De Lijn     2008-09-01  → Van Hool A309 / A309
+[232/289] 5311        ✓ Jonckheere Transit 2000 592-BBI    De Lijn     2009-11-23  → Jonckheere Transit 2000 / Jon
+[233/289] 5329        ✓ Van Hool newAG300       PDQ-797    De Lijn     2009-07-27  → Van Hool AG300 / AG300
+[234/289] 5332        ✓ Van Hool newAG300       636-APX    De Lijn     2009-09-08  → Van Hool AG300 / AG300
+[235/289] 5348        ✓ Van Hool newA300Hyb     HVB-003    De Lijn     2009-02-12  → (新车型，待归一见报告)
+[236/289] 5364        ✓ Van Hool newAG300Hyb    977-AZI    De Lijn     2009-10-13  → Van Hool AG300 H / AG300
+[237/289] 5365        ✓ Van Hool newAG300Hyb    1954.P     De Lijn     2009-10-22  → Van Hool AG300 H / AG300
+[238/289] 5374        ✓ Van Hool newAG300Hyb    656-BEP    De Lijn     2010-01-19  → Van Hool AG300 H / AG300
+[239/289] 5375        ✓ Van Hool newAG300Hyb    911-BEQ    De Lijn     2010-01-27  → Van Hool AG300 H / AG300
+[240/289] 5381        ✓ Van Hool newAG300Hyb    JHS-950    De Lijn     2010-03-08  → Van Hool AG300 H / AG300
+[241/289] 5383        ✓ Jonckheere ProCity      1-YDH-761  De Lijn     2020-07-27  → (新车型，待归一见报告)
+[242/289] 5385        ✓ Jonckheere ProCity      610-BBI    De Lijn     2009-11-23  → (新车型，待归一见报告)
+[243/289] 5386        ✓ Jonckheere ProCity      611-BBI    De Lijn     2009-11-23  → (新车型，待归一见报告)
+[244/289] 5400        ✓ Jonckheere ProCity      628-BBI    De Lijn     2009-11-23  → (新车型，待归一见报告)
+[245/289] 5408        ✓ Van Hool newA360Hyb     1-PAN-383  De Lijn     2016-05-23  → Van Hool A360 H / A360
+[246/289] 5414        ✓ Van Hool newA360Hyb     891-BXB    De Lijn     2010-08-24  → Van Hool A360 H / A360
+[247/289] 5427        ✓ Van Hool newA360Hyb     958-CAJ    De Lijn     2010-09-23  → Van Hool A360 H / A360
+[248/289] 5430        ✓ Van Hool newA360Hyb     1-APC-929  De Lijn     2011-02-24  → Van Hool A360 H / A360
+[249/289] 5433        ✓ Van Hool newA360Hyb     1-APC-942  De Lijn     2011-02-24  → Van Hool A360 H / A360
+[250/289] 5434        ✓ Van Hool newA360Hyb     1-APC-916  De Lijn     2011-02-24  → Van Hool A360 H / A360
+[251/289] 5444        ✓ Van Hool newA360Hyb     1-APC-879  De Lijn     2011-02-24  → Van Hool A360 H / A360
+[252/289] 5504        ✓ Van Hool newA360        1-BVI-310  De Lijn     2011-09-13  → Van Hool A360 / A360

@@ -1,0 +1,90 @@
+{
+ "2294": {
+  "zhid": "H26931",
+  "plate": "1-UCN-060",
+  "body": "VDL Bus & Coach Citea SLE",
+  "chassis": "VDL Bus & Coach Citea",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2018-03-29",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H26931"
+ },
+ "2410": {
+  "zhid": "H27716",
+  "plate": "1-WHS-771",
+  "body": "VDL Bus & Coach Citea SLE Hybrid",
+  "chassis": "VDL Bus & Coach SLE120.280",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2019-06-11",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H27716"
+ },
+ "2418": {
+  "zhid": "H27724",
+  "plate": "1-WKW-539",
+  "body": "VDL Bus & Coach Citea SLE Hybrid",
+  "chassis": "VDL Bus & Coach SLE120.280",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2019-06-27",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H27724"
+ },
+ "4676": {
+  "zhid": "H2739",
+  "plate": "1280.P",
+  "body": "Van Hool newA309",
+  "chassis": "Van Hool 30901N",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2004-12-15",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H2739"
+ },
+ "4923": {
+  "zhid": "H2303",
+  "plate": "VRL-713",
+  "body": "Jonckheere Transit 2000 G",
+  "chassis": "Jonckheere P115",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2006-10-12",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H2303"
+ },
+ "5097": {
+  "zhid": "H4630",
+  "plate": "386.P.2",
+  "body": "Jonckheere Transit 2000",
+  "chassis": "Volvo B7RLE",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2007-09-28",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H4630"
+ },
+ "5463": {
+  "zhid": "H17500",
+  "plate": "427-BXC",
+  "body": "Van Hool newA360",
+  "chassis": "Van Hool 360",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2010-08-30",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H17500"
+ },
+ "5485": {
+  "zhid": "H17522",
+  "plate": "939-CEA",
+  "body": "Van Hool newA360",
+  "chassis": "Van Hool 360",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2010-11-10",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H17522"
+ }
+}

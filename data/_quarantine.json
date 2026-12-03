@@ -1,0 +1,568 @@
+{
+ "at": "2026-11-24T16:40:07.570Z",
+ "note": "体检发现明确错误的车号，构建时跳过。删掉对应条目即可恢复。",
+ "total": 51,
+ "items": [
+  {
+   "no": "31",
+   "code": "F4",
+   "name": "对应遗产车",
+   "reason": "车牌 1-DOB-731 对应遗产车：[erfgoed] NostalBus",
+   "detail": {
+    "本地车型": "Jonckheere TransCity"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "67",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 BVE-420 在 zone01 不属于本号：864101/Reizen De Valk | 864102/Reizen De Valk | 864101/Reizen De Valk",
+   "detail": {
+    "本地车型": "Berkhof Excellence 1000"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "78",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 NLI-023 在 zone01 不属于本号：330178/P. Van Mullem (Intratours-Van Mullem) | 331578/P. Van Mullem (Intratours-Van Mullem) | 无号/P. Van Mullem",
+   "detail": {
+    "本地车型": "Mercedes-Benz O345"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "82",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-TDH-462 在 zone01 不属于本号：无号/Reizen De Valk | 无号/Reizen De Valk | 无号/Reizen De Valk",
+   "detail": {
+    "本地车型": "Jonckheere Mistral 70"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "344",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 LNG-020 在 zone01 不属于本号：1344/Bus De Polder",
+   "detail": {
+    "本地车型": "Mercedes-Benz O405"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "432",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 BAC-722 在 zone01 不属于本号：465157/Bus De Polder | 465157/Bus De Polder | 465157/Bus De Polder",
+   "detail": {
+    "本地车型": "Mercedes-Benz O350 Tourismo I 15RHD"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "2013",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 902-BWC 在 zone01 不属于本号：无号/Betonne Jeugd | 无号/Betonne Jeugd",
+   "detail": {
+    "本地车型": "Van Hool A600"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "2750",
+   "code": "F4",
+   "name": "对应遗产车",
+   "reason": "车牌 OAD-870 对应遗产车：[erfgoed] De Lijn",
+   "detail": {
+    "本地车型": "Van Hool 420"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "2770",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-BXP-300 在 zone01 不属于本号：2769/De Lijn",
+   "detail": {
+    "本地车型": "VDL Citea II SLFA-180 Hybrid"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "2840",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-DFE-742 在 zone01 不属于本号：2839/De Lijn | 2839/De Lijn",
+   "detail": {
+    "本地车型": "VDL Citea II SLFA-180 Hybrid"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "3981",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1379.P 在 zone01 不属于本号：1830/NMVB-SNCV | 4779/NMVB SNCV | 4779/De Lijn",
+   "detail": {
+    "本地车型": "Van Hool A308"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "3984",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 0312.P 在 zone01 不属于本号：2522/NMVB-SNCV | 4824/NMVB SNCV | 4824/De Lijn",
+   "detail": {
+    "本地车型": "Van Hool A308"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "4131",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 0776.P 在 zone01 不属于本号：776/NMVB-SNCV | 2746/NMVB-SNCV | 5427/NMVB SNCV",
+   "detail": {
+    "本地车型": "Van Hool A308"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "4444",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 REM-233 在 zone01 不属于本号：4441/De Lijn",
+   "detail": {
+    "本地车型": "VDL Jonckheere Transit 2000G"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "4537",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 GWA-436 在 zone01 不属于本号：5648/De Lijn | 5648/De Lijn",
+   "detail": {
+    "本地车型": "VDL Jonckheere Transit 2000"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "4964",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 448-BVT 在 zone01 不属于本号：5356/De Lijn | 5356/De Lijn | 5356/De Lijn",
+   "detail": {
+    "本地车型": "Van Hool New A308 Hyb"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "5212",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-CXQ-817 在 zone01 不属于本号：无号/Atlas Cars",
+   "detail": {
+    "本地车型": "IVECO Crossway LE 12M"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "5730",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-HCE-070 在 zone01 不属于本号：5728/De Lijn",
+   "detail": {
+    "本地车型": "IVECO Crossway LE 12M"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "5877",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-KSE-269 在 zone01 不属于本号：5878/De Lijn | 5878/De Lijn",
+   "detail": {
+    "本地车型": "VDL Citea II SLF-120 Hybrid"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "5878",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-KSE-275 在 zone01 不属于本号：5877/De Lijn",
+   "detail": {
+    "本地车型": "VDL Citea II SLF-120 Hybrid"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "5958",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-JVU-851 在 zone01 不属于本号：5957/De Lijn | 5957/De Lijn",
+   "detail": {
+    "本地车型": "VDL Citea II SLF-120 Hybrid"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "6104",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 81-BRV-5 在 zone01 不属于本号：无号/Ebusco (NL-Helmond) [demo] | 无号/Ebusco (NL-Helmond) [demo]",
+   "detail": {
+    "本地车型": "Ebusco 2.2"
+   },
+   "src": "transphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "8951",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 PTP-778 在 zone01 不属于本号：440413/DB Traffic | 895112/DB Traffic | 895112/DB Traffic",
+   "detail": {
+    "本地车型": "Mercedes-Benz O305"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "10103",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 NQR-166 在 zone01 不属于本号：101104/Oostmalle Cars | 102103/Oostmalle Cars | 101104/Oostmalle Cars",
+   "detail": {
+    "本地车型": "Mercedes-Benz O345 Conecto I C"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "061012",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-HLQ-530 在 zone01 不属于本号：无号/Bus De Polder | 无号/Bus De Polder",
+   "detail": {
+    "本地车型": "IVECO Crossway 12M"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "102521",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 0919.P 在 zone01 不属于本号：4825/NMVB SNCV | 3921/TEC Hainaut",
+   "detail": {
+    "本地车型": "Van Hool A600"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "104816",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 GMN-867 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "O405"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "111810",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 RID-754 在 zone01 不属于本号：302010/Cars Lux | 331110/Cars Lux",
+   "detail": {
+    "本地车型": "Van Hool A600"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "270139",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-BWO-720 在 zone01 不属于本号：(270139)/[erfgoed] NostalBus | (270139)/[erfgoed] NostalBus",
+   "detail": {
+    "本地车型": "Van Hool A120P"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "401511",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 LWV-538 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "O405"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "440248",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 GLF-667 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "Van Hool A600"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "440416",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 ELB-941 在 zone01 不属于本号：895114/DB Traffic | 895114/DB Traffic | 895114/DB Traffic",
+   "detail": {
+    "本地车型": "Mercedes-Benz O305"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "440709",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 GLK-183 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "O405"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "440740",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 JZP-128 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "O405"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "440803",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-DWM-276 在 zone01 不属于本号：642039/Reizen De Valk | 642039/Reizen De Valk",
+   "detail": {
+    "本地车型": "Mercedes-Benz O530 Citaro Facelift LE"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "441010",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 LDQ-379 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "O405G"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "441429",
+   "code": "F3",
+   "name": "车主为空无法验证",
+   "reason": "车牌 KJD-824 车主为空，无法验证归属",
+   "detail": {
+    "本地车型": "Van Hool A600"
+   },
+   "src": "zone01",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "442823",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-ECN-578 在 zone01 不属于本号：442328/Reizen De Valk",
+   "detail": {
+    "本地车型": "Mercedes-Benz Citaro C2 G"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "492201",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 AMZ-112 在 zone01 不属于本号：无号/Ivo Tours",
+   "detail": {
+    "本地车型": "Hainje CSA-II"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "510120",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-FSG-583 在 zone01 不属于本号：610120/Bus De Polder | 610120/Bus De Polder | 610120/Bus De Polder",
+   "detail": {
+    "本地车型": "MAN NLC 12E"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "550710",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 854.P.6 在 zone01 不属于本号：361108/Mandel Car Toerisme | 550709/Mandel Car Toerisme (TIZ) | 361108/Mandel Car Toerisme",
+   "detail": {
+    "本地车型": "Mercedes-Benz O530 Citaro"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "610116",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-ERR-804 在 zone01 不属于本号：642042/Reizen De Valk",
+   "detail": {
+    "本地车型": "MAN NLC 12E"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "621159",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-BEF-039 在 zone01 不属于本号：623065/Waaslandia Autobussen | 623065/Waaslandia Autobussen",
+   "detail": {
+    "本地车型": "MAN NLC 12E"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "635042",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-KBW-671 在 zone01 不属于本号：635042*/De Duinen",
+   "detail": {
+    "本地车型": "MAN NLC 18C"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "642038",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-DVZ-025 在 zone01 不属于本号：641064/B&C",
+   "detail": {
+    "本地车型": "MAN NLC 18C"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "656052",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 1-RFV-850 在 zone01 不属于本号：304131/Van Mullem & Zonen (Hageland) | 304131/Van Mullem & Zonen (Hageland)",
+   "detail": {
+    "本地车型": "Van Hool New A330"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "660047",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-HBF-767 在 zone01 不属于本号：660046/Parmentier Autobus | 660046/Parmentier Autobus",
+   "detail": {
+    "本地车型": "Mercedes-Benz eCitaro"
+   },
+   "src": "transphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "666025",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 E-BUS-07 在 zone01 不属于本号：666026/De Wilg",
+   "detail": {
+    "本地车型": "IVECO Crossway LE ELEC (все)"
+   },
+   "src": "transphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "666026",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 E-BUS-06 在 zone01 不属于本号：666025/De Wilg",
+   "detail": {
+    "本地车型": "IVECO Crossway LE ELEC (все)"
+   },
+   "src": "transphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "703102",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 137-APG 在 zone01 不属于本号：(110818)/[erfgoed] NostalBus | (110818)/[erfgoed] NostalBus",
+   "detail": {
+    "本地车型": "Van Hool A120P"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  },
+  {
+   "no": "921095",
+   "code": "F1",
+   "name": "车牌不属于本号",
+   "reason": "车牌 2-EKM-022 在 zone01 不属于本号：621095/Kruger Autobus | 621095/Kruger Autobus",
+   "detail": {
+    "本地车型": "Van Hool A12 LF E"
+   },
+   "src": "busphoto",
+   "at": "2026-11-11"
+  }
+ ]
+}

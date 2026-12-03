@@ -1,0 +1,4 @@
+# fotobus 车场 ID 清单（每行一个）。update-pipeline.mjs --with-fotobus 会抓这些车场并合并未在册的车号。
+# 找更多 ID：浏览器打开 fotobus.msk.ru 搜 "De Lijn"/具体承包商，进车场页 URL 里的 /depot/<ID> 即 ID。
+# 注意：fotobus 的检索/统计页是 JS 动态加载，curl 抓不到，必须用「具体车场明细页」的 ID。
+5685

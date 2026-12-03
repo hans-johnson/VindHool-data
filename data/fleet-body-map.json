@@ -1,0 +1,349 @@
+{
+  "_readme": [
+    "zone01 车型原值 → 车队库规范写法 + 简称。_fix=1 表示这一行是必须执行的归一（不是参考）。",
+    "规范以 data/zone01-fleet.json 里用户已经认可的写法和 车型简写表-20261106.xlsx 的建议简写为准：",
+    "  品牌统一（Iveco→IVECO / Volvo→VOLVO / Scania→SCANIA / Higer→HIGER / Irizar→IRIZAR /",
+    "  Mercedes-Benz→MB / VDL Bus & Coach→VDL / Van Hool newXxx→Van Hool Xxx），",
+    "  数字代号统一（Citea II→Citea 2、Citaro C2→Citaro 2、Lion's City→NLC），",
+    "  简称取型号核心（A330/AG300/SLE/C1.5/C2/12E/Xwy/Ewy/Ctw），同一车型只用一个简称。",
+    "改这张表即可批量改正已入库的车型，不用动抓取脚本。"
+  ],
+  "map": {
+    "BYD B12.b": [
+      "BYD B12",
+      "B12"
+    ],
+    "BYD eBus": [
+      "BYD eBus",
+      "eBus"
+    ],
+    "Higer Azure": [
+      "HIGER Azure",
+      "Azure"
+    ],
+    "HIGER Azure 12": [
+      "HIGER Azure",
+      "Azure"
+    ],
+    "Irisbus Arway": [
+      "Irisbus Arway",
+      "Arway"
+    ],
+    "Irisbus Agora Line": [
+      "Irisbus Agora",
+      "Agora"
+    ],
+    "Irisbus Citelis Line": [
+      "Irisbus Citelis",
+      "Citelis"
+    ],
+    "Irizar i4 L": [
+      "IRIZAR i4",
+      "i4"
+    ],
+    "Irizar ie bus 12": [
+      "IRIZAR ie 12",
+      "ie"
+    ],
+    "Irizar ie bus 12m": [
+      "IRIZAR ie 12",
+      "ie"
+    ],
+    "Iveco  Crossway LE": [
+      "IVECO Crossway LE",
+      "Xwy"
+    ],
+    "Iveco Crossway LE": [
+      "IVECO Crossway LE",
+      "Xwy"
+    ],
+    "Iveco Crossway LE Elec": [
+      "IVECO Crossway LE E",
+      "Xwy"
+    ],
+    "Iveco Crossway LE Hybrid": [
+      "IVECO Crossway LE H",
+      "Xwy"
+    ],
+    "IVECO Crossway LE 12M": [
+      "IVECO Crossway LE",
+      "Xwy"
+    ],
+    "IVECO Crossway LE 12M ELEC (Facelift)": [
+      "IVECO Crossway LE E",
+      "Xwy"
+    ],
+    "IVECO Crossway LE ELEC (все)": [
+      "IVECO Crossway LE E",
+      "Xwy"
+    ],
+    "Iveco E-Way": [
+      "IVECO E-Way",
+      "Ewy"
+    ],
+    "Iveco E-Way 18": [
+      "IVECO E-Way 18",
+      "Ewy"
+    ],
+    "IVECO E-Way 18M": [
+      "IVECO E-Way 18",
+      "Ewy"
+    ],
+    "Jonckheere Transit 2000": [
+      "Jonckheere Transit 2000",
+      "Jon"
+    ],
+    "Jonckheere Transit 2000 G": [
+      "Jonckheere Transit 2000 G",
+      "Jon"
+    ],
+    "VDL Jonckheere Transit 2000": [
+      "Jonckheere Transit 2000",
+      "Jon"
+    ],
+    "VDL Jonckheere Transit 2000G": [
+      "Jonckheere Transit 2000 G",
+      "Jon"
+    ],
+    "VDL Bus & Coach Transit 2000": [
+      "VDL Transit 2000",
+      "Jon"
+    ],
+    "MAN Lion's City": [
+      "MAN NLC",
+      "12C"
+    ],
+    "MAN Lion's City 10E": [
+      "MAN NLC 10E",
+      "10E"
+    ],
+    "MAN Lion's City 12E": [
+      "MAN NLC 12E",
+      "12E"
+    ],
+    "MAN Lion's City 18E": [
+      "MAN NLC 18E",
+      "18E"
+    ],
+    "MAN Lion's City 18 EH": [
+      "MAN NLC 18E H",
+      "18E"
+    ],
+    "MAN Lion's City 18EH": [
+      "MAN NLC 18E H",
+      "18E"
+    ],
+    "MAN Lion's City G": [
+      "MAN NLC G",
+      "18C"
+    ],
+    "MAN Lion's City M": [
+      "MAN NLC M",
+      "A21"
+    ],
+    "Mercedes-Benz (aanp. Automet) Sprinter": [
+      "MB Sprinter",
+      "Spr"
+    ],
+    "Mercedes-Benz Sprinter": [
+      "MB Sprinter",
+      "Spr"
+    ],
+    "Mercedes-Benz Sprinter 516CDI": [
+      "MB Sprinter",
+      "Spr"
+    ],
+    "Mercedes-Benz Citaro C2": [
+      "MB Citaro 2",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro G C2": [
+      "MB Citaro 2 G",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro G C2 Hybrid": [
+      "MB Citaro 2 G H",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro K C2": [
+      "MB Citaro 2 K",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro LE": [
+      "MB Citaro 2 LE",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro LE C2": [
+      "MB Citaro 2 LE",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro LE C2 Hybrid": [
+      "MB Citaro 2 LE H",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro LEÜ C2": [
+      "MB Citaro 2 LE Ü",
+      "C2"
+    ],
+    "Mercedes-Benz Citaro II": [
+      "MB Citaro 1.5",
+      "C1.5"
+    ],
+    "Mercedes-Benz Citaro G II": [
+      "MB Citaro 1.5 G",
+      "C1.5"
+    ],
+    "Mercedes-Benz Conecto": [
+      "MB Conecto 1.5",
+      "O345"
+    ],
+    "Mercedes-Benz eCitaro": [
+      "MB eCitaro",
+      "eC"
+    ],
+    "Mercedes-Benz eCitaro G": [
+      "MB eCitaro G",
+      "eC"
+    ],
+    "Neoplan Tourliner C": [
+      "Neoplan Tourliner",
+      "Tourliner"
+    ],
+    "Scania Citywide LE": [
+      "SCANIA Citywide LE",
+      "Ctw"
+    ],
+    "SCANIA Citywide LE": [
+      "SCANIA Citywide LE",
+      "Ctw"
+    ],
+    "VDL Bus & Coach Citea SLE": [
+      "VDL Citea 2 SLE",
+      "SLE"
+    ],
+    "VDL Bus & Coach Citea SLE Hybrid": [
+      "VDL Citea 2 SLE H",
+      "SLE"
+    ],
+    "VDL Bus & Coach Citea SLFA": [
+      "VDL Citea 2 SLFA180",
+      "SLFA"
+    ],
+    "VDL Bus & Coach Citea SLFA Hybrid": [
+      "VDL Citea 2 SLFA180 H",
+      "SLFA"
+    ],
+    "VDL Bus & Coach Citea LE": [
+      "VDL Citea 2 LE",
+      "LE"
+    ],
+    "VDL Bus & Coach Citea LE-122": [
+      "VDL Citea 3 LE-122",
+      "Citea 3"
+    ],
+    "VDL Bus & Coach Citea LF-181": [
+      "VDL Citea 3 LF-181",
+      "Citea 3"
+    ],
+    "VDL Bus & Coach LF-181": [
+      "VDL Citea 3 LF-181",
+      "Citea 3"
+    ],
+    "VDL Bus & Coach SLF180.310": [
+      "VDL Citea 2 SLF120",
+      "SLF"
+    ],
+    "Van Hool  newA309": [
+      "Van Hool A309",
+      "A309"
+    ],
+    "Van Hool  newA330": [
+      "Van Hool A330",
+      "A330"
+    ],
+    "Van Hool  newAG300": [
+      "Van Hool AG300",
+      "AG300"
+    ],
+    "Van Hool newA309": [
+      "Van Hool A309",
+      "A309"
+    ],
+    "Van Hool newA309Hyb": [
+      "Van Hool A309 H",
+      "A309"
+    ],
+    "Van Hool newA330": [
+      "Van Hool A330",
+      "A330"
+    ],
+    "Van Hool newA360": [
+      "Van Hool A360",
+      "A360"
+    ],
+    "Van Hool newA360H": [
+      "Van Hool A360H",
+      "A360"
+    ],
+    "Van Hool newA360Hyb": [
+      "Van Hool A360 H",
+      "A360"
+    ],
+    "Van Hool newAG300": [
+      "Van Hool AG300",
+      "AG300"
+    ],
+    "Van Hool newAG300Hyb": [
+      "Van Hool AG300 H",
+      "AG300"
+    ],
+    "Van Hool A12 LF E": [
+      "Van Hool A12",
+      "A12"
+    ],
+    "Van Hool A120": [
+      "Van Hool A120",
+      "A120"
+    ],
+    "Van Hool A600": [
+      "Van Hool A600",
+      "A600"
+    ],
+    "Volvo 8900": [
+      "VOLVO 8900",
+      "v89"
+    ],
+    "VOLVO 7900 I Hybrid": [
+      "VOLVO 7900H",
+      "v79"
+    ],
+    "Yutong U12": [
+      "Yutong U12",
+      "U12"
+    ],
+    "Siemens MGT6-2": [
+      "SIEMENS MGT6-2",
+      "MGT6"
+    ],
+    "Siemens MGT6-2A": [
+      "SIEMENS MGT6-2A",
+      "MGT6"
+    ],
+    "Siemens MGT6-2B": [
+      "SIEMENS MGT6-2B",
+      "MGT6"
+    ],
+    "Bombardier Flexity 2": [
+      "Bombardier Flexity 2",
+      "Flexity"
+    ],
+    "BN PCC Gent": [
+      "BN PCC Gent",
+      "PCC"
+    ],
+    "BN PCC Gent (modernised)": [
+      "BN PCC Gent mod",
+      "PCC"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "no": "3479",
+  "body": "VDL Bus & Coach Citea LF-181",
+  "chassis": "VDL Bus & Coach LF-181E",
+  "owner": "De Lijn",
+  "plate": "",
+  "from": "2026-01-01",
+  "src": "3479.html"
+ },
+ {
+  "no": "5234",
+  "body": "Van Hool newAG300",
+  "chassis": "Van Hool 31801N",
+  "owner": "De Lijn",
+  "plate": "2-HPR-910",
+  "from": "2025-09-25",
+  "src": "YHK_549.html"
+ },
+ {
+  "no": "143007",
+  "body": "Mercedes-Benz Citaro G C2",
+  "chassis": "Mercedes-Benz O 530G",
+  "owner": "Heyerick",
+  "plate": "2-HLC-226",
+  "from": "2025-08-19",
+  "src": "3313.html"
+ }
+]

@@ -1,2 +1,9 @@
 .wrangler/
 node_modules/
+/index.html
+data/logs/
+data/.gtfs-cache/
+data/cache/
+data/photo-heat/
+data/.chrome-*/
+data/_shot/

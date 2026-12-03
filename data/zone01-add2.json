@@ -1,0 +1,35 @@
+{
+ "3479": {
+  "zhid": "H31668",
+  "plate": "",
+  "body": "VDL Bus & Coach Citea LF-181",
+  "chassis": "VDL Bus & Coach LF-181E",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2026-01-01",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H31668"
+ },
+ "5234": {
+  "zhid": "H3107",
+  "plate": "2-HPR-910",
+  "body": "Van Hool newAG300",
+  "chassis": "Van Hool 31801N",
+  "operator": "De Lijn",
+  "opNo": "",
+  "from": "2025-09-25",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H3107"
+ },
+ "143007": {
+  "zhid": "H25044",
+  "plate": "2-HLC-226",
+  "body": "Mercedes-Benz Citaro G C2",
+  "chassis": "Mercedes-Benz O 530G",
+  "operator": "Heyerick",
+  "opNo": "",
+  "from": "2025-08-19",
+  "to": "",
+  "url": "https://www.zone01.be/hercules/bus/H25044"
+ }
+}

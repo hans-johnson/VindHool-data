@@ -1,9 +1,7 @@
-// VindHool 网页入口：Basic Auth + 从 GitHub 取最新 index.html（边缘缓存）
-// 需要的 Worker secrets：BASIC_USER、BASIC_PASS、APP_KEY（App 内嵌，用于跳过密码框）
+// VindHool 网页入口：Basic Auth + 流式转发 GitHub 上的最新 index.html
+// Worker secrets：BASIC_USER、BASIC_PASS、APP_KEY（App 内嵌，用于跳过密码框）
 
 const RAW_URL = 'https://raw.githubusercontent.com/hans-johnson/VindHool-data/main/www/index.html';
-const CACHE_KEY = 'https://vinhool-cache.internal/index.html';
-const CACHE_TTL = 300;
 const REALM = 'VindHool';
 
 function unauthorized() {
@@ -21,8 +19,7 @@ function safeEqual(a, b) {
 }
 
 function isAuthorized(request, env) {
-  const url = new URL(request.url);
-  const key = url.searchParams.get('k');
+  const key = new URL(request.url).searchParams.get('k');
   if (key && env.APP_KEY && safeEqual(key, env.APP_KEY)) return true;
   if (!env.BASIC_USER || !env.BASIC_PASS) return false;
   const expected = `Basic ${btoa(`${env.BASIC_USER}:${env.BASIC_PASS}`)}`;
@@ -30,32 +27,25 @@ function isAuthorized(request, env) {
 }
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     if (!isAuthorized(request, env)) return unauthorized();
-
-    const cache = caches.default;
-    let cached = await cache.match(CACHE_KEY);
-    if (!cached) {
+    try {
       const upstream = await fetch(RAW_URL, {
         headers: { 'User-Agent': 'vinhool-worker' },
-        cf: { cacheEverything: true, cacheTtl: CACHE_TTL },
+        cf: { cacheEverything: true, cacheTtl: 300 },
       });
       if (!upstream.ok) {
         return new Response(`上游取页失败：HTTP ${upstream.status}`, { status: 502 });
       }
-      cached = new Response(await upstream.text(), {
-        headers: {
-          'Content-Type': 'text/html; charset=utf-8',
-          'Cache-Control': `public, max-age=${CACHE_TTL}`,
-        },
-      });
-      ctx.waitUntil(cache.put(CACHE_KEY, cached.clone()));
+      const headers = new Headers();
+      headers.set('Content-Type', 'text/html; charset=utf-8');
+      headers.set('Cache-Control', 'no-store');
+      headers.set('X-Robots-Tag', 'noindex, nofollow');
+      headers.set('X-Content-Type-Options', 'nosniff');
+      const body = request.method === 'HEAD' ? null : upstream.body;
+      return new Response(body, { status: 200, headers });
+    } catch (e) {
+      return new Response(`worker error: ${e && e.message ? e.message : String(e)}`, { status: 500 });
     }
-
-    const headers = new Headers(cached.headers);
-    headers.set('Cache-Control', 'no-store');
-    headers.set('X-Robots-Tag', 'noindex, nofollow');
-    headers.set('X-Content-Type-Options', 'nosniff');
-    return new Response(request.method === 'HEAD' ? null : cached.body, { status: 200, headers });
   },
 };

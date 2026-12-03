@@ -1,0 +1,1110 @@
+{
+ "_说明": "人工车型名覆盖表。构建时最后一道应用，优先级高于 zone01 原名、transphoto 原名、busphoto 旧库名和 normModel 自动归一。",
+ "_用法": "byKey 键为「车型||底盘||简称」，精确到一行；byBody 按车型名整体匹配。byKey 优先。值为 {body, abbr, chassis}，只写要改的字段；chassis 写成空字符串表示清空。",
+ "_来源": "由 tools/apply-model-review.js 从 data/_model-review.csv 生成，基准 data/_model-review-baseline.json。",
+ "_生成时间": "2026-11-11T07:17:27.452Z",
+ "byKey": {
+  "Van Hool AG300||Van Hool 31801N||AG300": {
+   "chassis": ""
+  },
+  "MAN NLC 12E||MAN 12E (NL326)||12E": {
+   "chassis": ""
+  },
+  "MAN NLC 12E||MAN 12E (NL367)||12E": {
+   "chassis": ""
+  },
+  "MAN NLC 12E||MAN 12E||12E": {
+   "chassis": ""
+  },
+  "IVECO Crossway LE||Iveco 5246P||Xwy": {
+   "chassis": ""
+  },
+  "MAN LC A21||MAN A21 (NL283)||A21": {
+   "chassis": ""
+  },
+  "MAN LC A21||MAN A21 (NL273)||A21": {
+   "chassis": ""
+  },
+  "MAN LC A21||MAN A21 (NL280)||A21": {
+   "chassis": ""
+  },
+  "MAN LC A21||MAN A21 (NL283)||C1": {
+   "abbr": "A21",
+   "chassis": ""
+  },
+  "IVECO Crossway LE E||Iveco 5546J||Xwy": {
+   "chassis": ""
+  },
+  "VDL Citea 2 SLE120||VDL Bus & Coach SLE120.280||SLE": {
+   "chassis": ""
+  },
+  "VDL Citea 2 SLE120||VDL Bus & Coach SLE120.310||SLE": {
+   "chassis": ""
+  },
+  "Van Hool A600||Van Hool 600/2||A600": {
+   "chassis": ""
+  },
+  "Van Hool A600||Van Hool 600||VH": {
+   "abbr": "A600",
+   "chassis": ""
+  },
+  "Van Hool A600||Van Hool 600||A600": {
+   "chassis": ""
+  },
+  "Van Hool A600||Van Hool 600/2||AG300": {
+   "abbr": "A600",
+   "chassis": ""
+  },
+  "VDL Citea 2 SLF120||VDL Bus & Coach SLF120.210||SLF": {
+   "chassis": ""
+  },
+  "VDL Citea 2 SLF120||VDL Bus & Coach SLF120.310||SLF": {
+   "chassis": ""
+  },
+  "VDL Citea 2 SLF120||VDL Bus & Coach SLE120.210||SLF": {
+   "chassis": ""
+  },
+  "VDL Citea 2 SLF120||VDL Bus & Coach SLF180.310||SLF": {
+   "chassis": ""
+  },
+  "Jonckheere Transit 2000||B7RLE||Jon": {
+   "abbr": "B7R"
+  },
+  "Jonckheere Transit 2000||Volvo B7RLE||Jon": {
+   "abbr": "B7R",
+   "chassis": "B7RLE"
+  },
+  "Jonckheere Transit 2000||L94||Jon": {
+   "abbr": "L94"
+  },
+  "Jonckheere Transit 2000||B10BLE||Jon": {
+   "abbr": "B10B"
+  },
+  "Jonckheere Transit 2000||B10B||Jon": {
+   "abbr": "B10B"
+  },
+  "MB Citaro 2 LE||Mercedes-Benz O 530LE||C2": {
+   "chassis": ""
+  },
+  "MB Citaro 2 LE||Mercedes-Benz O 530LE||O405": {
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "MB eCitaro||Mercedes-Benz O 530E||eC": {
+   "chassis": ""
+  },
+  "MB eCitaro||Mercedes O 530E||eC": {
+   "chassis": ""
+  },
+  "MAN NLC 18E||MAN 18E (NG544)||18E": {
+   "chassis": ""
+  },
+  "MAN NLC 18E||MAN 18E (NG374)||18E": {
+   "chassis": ""
+  },
+  "O405||Mercedes-Benz O 405||O405": {
+   "chassis": ""
+  },
+  "Van Hool A360||Van Hool 360||A360": {
+   "chassis": ""
+  },
+  "MB Citaro 2 LE H||Mercedes-Benz O 530LE||C2": {
+   "chassis": ""
+  },
+  "Van Hool A309||Van Hool 30901N||A309": {
+   "chassis": ""
+  },
+  "Van Hool A309||Van Hool 309||A309": {
+   "chassis": ""
+  },
+  "VDL Jonckheere Transit 2000G||||T2000G": {
+   "body": "Jonckheere Transit 2000G",
+   "abbr": "Jon G",
+   "chassis": "P115"
+  },
+  "VDL Jonckheere Transit 2000G||Volvo B10MA-55||T2000G": {
+   "body": "Jonckheere Transit 2000G",
+   "abbr": "B10MA",
+   "chassis": "B10MA"
+  },
+  "MB Citaro 1||Mercedes-Benz O 530||C1": {
+   "chassis": ""
+  },
+  "Jonckheere Transit 2000 G||Jonckheere P115||Jon": {
+   "abbr": "Jon G",
+   "chassis": ""
+  },
+  "Jonckheere Transit 2000 G||B10MA||Jon": {
+   "abbr": "B10MA"
+  },
+  "Jonckheere Transit 2000 G||||Jon": {
+   "abbr": "Jon G"
+  },
+  "SCANIA Citywide LE||Scania K320 UB4x2 LB||Ctw": {
+   "chassis": ""
+  },
+  "SCANIA Citywide LE||Scania K280UB4X2LB||Ctw": {
+   "chassis": ""
+  },
+  "SCANIA Citywide LE||Scania CK 320 UB4x2LB||Ctw": {
+   "chassis": ""
+  },
+  "Van Hool A360H||Van Hool 360||A360": {
+   "chassis": ""
+  },
+  "Van Hool A360H||Van Hool 360H||A360": {
+   "chassis": ""
+  },
+  "Van Hool A360H||Van Hool 36002N||A360": {
+   "chassis": ""
+  },
+  "Van Hool A360H||Van Hool 360S2||A360": {
+   "chassis": ""
+  },
+  "Van Hool A360H||Van Hool 36001N||A360": {
+   "chassis": ""
+  },
+  "MB Citaro 1.5 LE||Mercedes-Benz O 530LE||C1.5": {
+   "chassis": ""
+  },
+  "MB Citaro 1.5 G||Mercedes-Benz O 530G||C1.5": {
+   "chassis": ""
+  },
+  "Двухосный моторный Energie||Brossel AB6DS||": {
+   "chassis": ""
+  },
+  "MAN LC A23||MAN A23 (NG323)||A23": {
+   "chassis": ""
+  },
+  "Van Hool A308||Van Hool 308||A308": {
+   "chassis": ""
+  },
+  "Van Hool A308||Van Hool 308/1||A308": {
+   "chassis": ""
+  },
+  "VDL Jonckheere Transit 2000||Volvo B7RLE||T2000": {
+   "body": "Jonckheere Transit 2000",
+   "abbr": "B7R",
+   "chassis": "B7RLE"
+  },
+  "VDL Jonckheere Transit 2000||Volvo B10BLE||T2000": {
+   "body": "Jonckheere Transit 2000",
+   "abbr": "B10B",
+   "chassis": "B10BLE"
+  },
+  "VDL Jonckheere Transit 2000||Scania L94 UB4x2LB||T2000": {
+   "body": "Jonckheere Transit 2000",
+   "abbr": "L94",
+   "chassis": "L94"
+  },
+  "VDL Jonckheere Transit 2000||||T2000": {
+   "body": "Jonckheere Transit 2000"
+  },
+  "VDL Jonckheere Transit 2000||Volvo B7RLE 4x2||T2000": {
+   "body": "Jonckheere Transit 2000",
+   "abbr": "B7R",
+   "chassis": "B7RLE"
+  },
+  "MB Citaro 2 G||Mercedes-Benz O 530G||C2": {
+   "chassis": ""
+  },
+  "MB Citaro 2 G||Mercedes O 530G||C2": {
+   "chassis": ""
+  },
+  "Van Hool A330||Van Hool 320||A330": {
+   "chassis": ""
+  },
+  "VDL MidCity||Mercedes-Benz 516CDi||MidCity": {
+   "chassis": ""
+  },
+  "VDL MidCity||Mercedes-Benz Sprinter 516CDI||MidCity": {
+   "chassis": ""
+  },
+  "MB Conecto 1.5||Mercedes-Benz O 345||O345": {
+   "chassis": ""
+  },
+  "MAN NLC 10E||MAN 10E||10E": {
+   "chassis": ""
+  },
+  "O405G||||O405": {
+   "body": "MB O405G"
+  },
+  "O405G||Mercedes-Benz O 405G||O405": {
+   "chassis": ""
+  },
+  "Jonckheere TransCity||O305||Jon": {
+   "abbr": "O305",
+   "chassis": ""
+  },
+  "Jonckheere TransCity||B10R||Jon": {
+   "abbr": "B10R"
+  },
+  "Jonckheere TransCity||Volvo B10R-55||Tran": {
+   "abbr": "B10R",
+   "chassis": "B10R"
+  },
+  "Jonckheere TransCity||DAF MB200 DKL600||Tran": {
+   "abbr": "DKL"
+  },
+  "MB Citaro 1.5||Mercedes-Benz O 530||C1.5": {
+   "chassis": ""
+  },
+  "MB Citaro 1.5||Mercedes-Benz O 530||Cito": {
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "MB Citaro 1.5||Mercedes-Benz O 530||Spr": {
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Van Hool A330FC||Van Hool||A330FC": {
+   "chassis": ""
+  },
+  "Van Hool Linea||Scania L113 CLL AA||VH": {
+   "chassis": "L113"
+  },
+  "Van Hool Linea||Volvo B10R-55||C2": {
+   "abbr": "VH",
+   "chassis": "B10R"
+  },
+  "O405N2||Mercedes-Benz O 405N||O405": {
+   "chassis": ""
+  },
+  "Jonckheere Pro-City||Jonckheere PLF69-175||Jon": {
+   "body": "Jonckheere ProCity"
+  },
+  "Jonckheere Pro-City||Peugeot Boxer||Jon": {
+   "body": "Jonckheere ProCity"
+  },
+  "MAN LC A47||MAN A47 (NL293)||A47": {
+   "chassis": ""
+  },
+  "MB Citaro 1.5 LEÜ||Mercedes-Benz O 530LE||C1.5": {
+   "chassis": ""
+  },
+  "MB Sprinter||Mercedes-Benz Sprinter||Spr": {
+   "chassis": ""
+  },
+  "Van Hool AG300H||Van Hool 31801H||AG300": {
+   "chassis": ""
+  },
+  "Jonckheere Communo||B10B||Jon": {
+   "abbr": "B10B"
+  },
+  "Jonckheere Transit||Volvo B10B||": {
+   "chassis": "B10B"
+  },
+  "Jonckheere Transit||Scania L94 (all)||": {
+   "abbr": "L94",
+   "chassis": "L94"
+  },
+  "Jonckheere Deauville 45||Volvo B10M||": {
+   "chassis": "B10M"
+  },
+  "Jonckheere Mistral 50||Volvo B12||": {
+   "chassis": "B12"
+  },
+  "Jonckheere Mistral 50||Scania K94 IB4x2NB||": {
+   "chassis": "K94"
+  },
+  "MB Sprinter II||Mercedes-Benz 51..CDi||C1.5": {
+   "abbr": "Spr",
+   "chassis": ""
+  },
+  "Setra S215 SL||Setra S215||S215": {
+   "chassis": ""
+  },
+  "Van Hool A300 H||Van Hool 30001H||A330": {
+   "chassis": ""
+  },
+  "VOLVO 7900E||Volvo B0E Electric||v79": {
+   "abbr": "V79",
+   "chassis": ""
+  },
+  "VOLVO 7900E||MCV||v79": {
+   "abbr": "V79"
+  }
+ },
+ "byBody": {
+  "VDL Citea 2 SLFA180 H": {
+   "body": "VDL Citea 2 SLFA180 H",
+   "abbr": "SLFA",
+   "chassis": ""
+  },
+  "IVECO E-Way": {
+   "body": "IVECO E-Way",
+   "abbr": "Ewy",
+   "chassis": ""
+  },
+  "BYD B12": {
+   "body": "BYD B12",
+   "abbr": "B12",
+   "chassis": ""
+  },
+  "VDL Citea 2 SLFA180": {
+   "body": "VDL Citea 2 SLFA180",
+   "abbr": "SLFA",
+   "chassis": ""
+  },
+  "VDL Citea 2 SLE": {
+   "body": "VDL Citea 2 SLE",
+   "abbr": "SLE",
+   "chassis": ""
+  },
+  "BYD K9UD": {
+   "body": "BYD K9UD",
+   "abbr": "K9",
+   "chassis": ""
+  },
+  "VDL Citea 3 LF-181": {
+   "body": "VDL Citea 3 LF-181",
+   "abbr": "VDL3",
+   "chassis": ""
+  },
+  "Mercedes-Benz O405": {
+   "body": "MB O405",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "Van Hool A309 H": {
+   "body": "Van Hool A309 H",
+   "abbr": "A309",
+   "chassis": ""
+  },
+  "Van Hool New AG300": {
+   "body": "Van Hool AG300",
+   "abbr": "AG300",
+   "chassis": ""
+  },
+  "MB eCitaro G": {
+   "body": "MB eCitaro G",
+   "abbr": "eC",
+   "chassis": ""
+  },
+  "VDL Citea 2 SLE H": {
+   "body": "VDL Citea 2 SLE H",
+   "abbr": "SLE",
+   "chassis": ""
+  },
+  "Van Hool A12": {
+   "body": "Van Hool A12",
+   "abbr": "A12",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro": {
+   "body": "MB O530 Citaro",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Van Hool A360K": {
+   "body": "Van Hool A360K",
+   "abbr": "A360",
+   "chassis": ""
+  },
+  "MAN NLC 18C H": {
+   "body": "MAN NLC 18C H",
+   "abbr": "18C",
+   "chassis": ""
+  },
+  "MB Citaro 2 G H": {
+   "body": "MB Citaro 2 G H",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Van Hool A300": {
+   "body": "Van Hool A300",
+   "abbr": "A300",
+   "chassis": ""
+  },
+  "IRIZAR ie 12": {
+   "body": "IRIZAR ie 12",
+   "abbr": "ie",
+   "chassis": ""
+  },
+  "IVECO E-Way 18": {
+   "body": "IVECO E-Way 18",
+   "abbr": "Ewy",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro Facelift LE": {
+   "body": "MB C1.5 LE",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Yutong U12": {
+   "body": "Yutong U12",
+   "abbr": "U12",
+   "chassis": ""
+  },
+  "Mercedes-Benz Sprinter 516CDI": {
+   "body": "MB Sprinter 516CDI",
+   "abbr": "Sprinter",
+   "chassis": ""
+  },
+  "Mercedes-Benz eCitaro": {
+   "body": "MB eCitaro",
+   "abbr": "eC",
+   "chassis": ""
+  },
+  "Van Hool New A360H": {
+   "body": "Van Hool A360H",
+   "abbr": "A360",
+   "chassis": ""
+  },
+  "VDL Citea 3 LF-122": {
+   "body": "VDL Citea 3 LF-122",
+   "abbr": "VDL3",
+   "chassis": ""
+  },
+  "Van Hool AG500": {
+   "body": "Van Hool AG500",
+   "abbr": "AG500",
+   "chassis": ""
+  },
+  "VDL Citea 2 LE": {
+   "body": "VDL Citea 2 LE",
+   "abbr": "LE",
+   "chassis": ""
+  },
+  "BYD eBus": {
+   "body": "BYD K9UD",
+   "abbr": "K9",
+   "chassis": ""
+  },
+  "Mercedes-Benz Citaro C2 LE": {
+   "body": "MB Citaro C2 LE",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "MB Citaro 2": {
+   "body": "MB Citaro 2",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Van Hool Exqui.City 24 H": {
+   "body": "Van Hool Exqui.City 24 H",
+   "abbr": "Exq24",
+   "chassis": ""
+  },
+  "CRRC TEG6853": {
+   "body": "CRRC TEG6853",
+   "abbr": "TEG",
+   "chassis": ""
+  },
+  "VDL Citea 2 SLF120 E": {
+   "body": "VDL Citea 2 SLF120 E",
+   "abbr": "SLF",
+   "chassis": ""
+  },
+  "Van Hool A330K": {
+   "body": "Van Hool A330K",
+   "abbr": "A330",
+   "chassis": ""
+  },
+  "Van Hool A360 H": {
+   "body": "Van Hool A360 H",
+   "abbr": "A360",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro G": {
+   "body": "MB C1 G",
+   "abbr": "C1",
+   "chassis": ""
+  },
+  "Van Hool A120": {
+   "body": "Van Hool A120",
+   "abbr": "A120",
+   "chassis": ""
+  },
+  "VDL Citea 3 LE-122": {
+   "body": "VDL Citea 3 LE-122",
+   "abbr": "VDL3",
+   "chassis": ""
+  },
+  "Mercedes-Benz Citaro C2 LE Hybrid": {
+   "body": "MB Citaro C2 LE H",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro Facelift G": {
+   "body": "MB C1.5 G",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "SL202": {
+   "body": "SL202",
+   "abbr": "SL2",
+   "chassis": ""
+  },
+  "Van Hool New A309": {
+   "body": "Van Hool A309",
+   "abbr": "A309",
+   "chassis": ""
+  },
+  "VDL Citea II SLF-120 Hybrid": {
+   "body": "VDL Citea 2 SLF-120 H",
+   "abbr": "SLF",
+   "chassis": ""
+  },
+  "IVECO Crossway LE 12M ELEC (Facelift)": {
+   "body": "IVECO Crossway LE 12m E",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "Mercedes-Benz O405G": {
+   "body": "MB O405G",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "Van Hool New A308 Hyb": {
+   "body": "Van Hool New A308 H",
+   "abbr": "A308",
+   "chassis": ""
+  },
+  "VDL Citea II SLE-120.310": {
+   "body": "VDL Citea 2 SLE-120.310",
+   "abbr": "SLF",
+   "chassis": ""
+  },
+  "MAN 791 SL202": {
+   "body": "MAN SL202",
+   "abbr": "SL2",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro Facelift": {
+   "body": "MB O530 C1.5",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Scania Citywide I LE": {
+   "body": "SCANIA Citywide LE",
+   "abbr": "Ctw",
+   "chassis": ""
+  },
+  "Van Hool A508": {
+   "body": "Van Hool A508",
+   "abbr": "A508",
+   "chassis": ""
+  },
+  "VDL Citea 2 LLE-99 E": {
+   "body": "VDL Citea 2 LLE-99 E",
+   "abbr": "LLE",
+   "chassis": ""
+  },
+  "VDL Jonckheere Transit 2000M": {
+   "body": "Jonckheere Transit 2000M",
+   "abbr": "A35",
+   "chassis": ""
+  },
+  "Mercedes-Benz O345": {
+   "body": "MB O345",
+   "abbr": "O345",
+   "chassis": ""
+  },
+  "Van Hool A12 LF E": {
+   "body": "Van Hool A12",
+   "abbr": "A12",
+   "chassis": ""
+  },
+  "Volvo 7700A": {
+   "body": "VOLVO 7700A",
+   "abbr": "V77",
+   "chassis": ""
+  },
+  "IVECO Crossway LE 12M": {
+   "body": "IVECO Crossway LE 12m E",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "MB Citaro 2 K": {
+   "body": "MB Citaro 2 K",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "MB Citaro 2 LE Ü": {
+   "body": "MB Citaro 2 LE Ü",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Mercedes-Benz Citaro C2 G": {
+   "body": "MB Citaro C2 G",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Mercedes-Benz O550 Integro I": {
+   "body": "MB O550 Integro I",
+   "abbr": "O550",
+   "chassis": ""
+  },
+  "Van Hool AG300 H": {
+   "body": "Van Hool AG300 H",
+   "abbr": "AG300",
+   "chassis": ""
+  },
+  "Joost Belbus": {
+   "body": "Joost Belbus",
+   "abbr": "",
+   "chassis": ""
+  },
+  "MAN NLC 12C H": {
+   "body": "MAN NLC 12C H",
+   "abbr": "12C",
+   "chassis": ""
+  },
+  "MB Intouro L": {
+   "body": "MB Intouro L",
+   "abbr": "Intouro",
+   "chassis": ""
+  },
+  "Mercedes-Benz O405GN2": {
+   "body": "MB O405GN2",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "Van Hool A120P": {
+   "body": "Van Hool A120P",
+   "abbr": "A120",
+   "chassis": ""
+  },
+  "Berkhof Exc. 1000": {
+   "body": "Berkhof Exc. 1000",
+   "abbr": "Exc",
+   "chassis": "K113"
+  },
+  "Den Oudsten Alliance Intercity B95": {
+   "body": "Den Oudsten Alliance Intercity B95",
+   "abbr": "B95",
+   "chassis": ""
+  },
+  "Den Oudsten B88": {
+   "body": "Den Oudsten B88",
+   "abbr": "Den",
+   "chassis": ""
+  },
+  "Ebusco 3.0": {
+   "body": "Ebusco 3.0",
+   "abbr": "Eb3.0",
+   "chassis": ""
+  },
+  "HIGER Azure": {
+   "body": "HIGER KLQ6125GEV3",
+   "abbr": "KLQ",
+   "chassis": ""
+  },
+  "HIGER KLQ6125GEV3": {
+   "body": "HIGER KLQ6125GEV3",
+   "abbr": "KLQ",
+   "chassis": ""
+  },
+  "Irizar i6S 14.37 LNG": {
+   "body": "Irizar i6S 14.37 LNG",
+   "abbr": "i6S",
+   "chassis": ""
+  },
+  "IVECO Crossway LE 13M": {
+   "body": "IVECO Crossway LE 13m",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "IVECO Crossway LE H": {
+   "body": "IVECO Crossway LE H",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "Jonckheere 056": {
+   "body": "Jonckheere 056",
+   "abbr": "",
+   "chassis": "B10R"
+  },
+  "Jonckheere Jubilee P599": {
+   "body": "Jonckheere Jubilee P599",
+   "abbr": "",
+   "chassis": "K112"
+  },
+  "Jonckheere Mistral 70": {
+   "body": "Jonckheere Mistral 70",
+   "abbr": "",
+   "chassis": "B12"
+  },
+  "Jonckheere Transit 2000 M": {
+   "body": "Jonckheere Transit 2000 M",
+   "abbr": "A35",
+   "chassis": "A35"
+  },
+  "MAN EL202": {
+   "body": "MAN EL202",
+   "abbr": "EL2",
+   "chassis": ""
+  },
+  "MB 413CDi": {
+   "body": "MB 413CDi",
+   "abbr": "Spr",
+   "chassis": ""
+  },
+  "MB Citaro 2 Ü": {
+   "body": "MB Citaro 2 Ü",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Mercedes-Benz Citaro C2 G Hybrid": {
+   "body": "MB Citaro C2 G H",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "Mercedes-Benz eCitaro G": {
+   "body": "MB eCitaro G",
+   "abbr": "eC",
+   "chassis": ""
+  },
+  "Mercedes-Benz O345 Conecto I C": {
+   "body": "MB Conecto I C",
+   "abbr": "O345",
+   "chassis": ""
+  },
+  "Mercedes-Benz Tourismo III 15RHD": {
+   "body": "MB Tourismo III 15RHD",
+   "abbr": "",
+   "chassis": ""
+  },
+  "O305G": {
+   "body": "MB O305G",
+   "abbr": "O305",
+   "chassis": ""
+  },
+  "Van Hool AI119/2": {
+   "body": "Van Hool AI119/2",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool Exqui.City 18 Electric": {
+   "body": "Van Hool Exqui.City 18 E",
+   "abbr": "Exq18",
+   "chassis": ""
+  },
+  "Van Hool New AG300 Hyb": {
+   "body": "Van Hool New AG300 H",
+   "abbr": "AG300",
+   "chassis": ""
+  },
+  "Van Hool T815 Acron": {
+   "body": "Van Hool T815 Acron",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "VDL Citea I CLE-120.310": {
+   "body": "VDL Citea 1 CLE-120.310",
+   "abbr": "CLE",
+   "chassis": ""
+  },
+  "VDL Jonckheere Procity": {
+   "body": "Jonckheere Procity",
+   "abbr": "Procity",
+   "chassis": ""
+  },
+  "VDL Transit 2000": {
+   "body": "VDL Transit 2000",
+   "abbr": "Jon",
+   "chassis": ""
+  },
+  "VOLVO 7700A": {
+   "body": "VOLVO 7700A",
+   "abbr": "V77",
+   "chassis": ""
+  },
+  "Volvo 7900 I Electric": {
+   "body": "VOLVO 7900E",
+   "abbr": "V79",
+   "chassis": ""
+  },
+  "Berkhof Axial 70": {
+   "body": "Berkhof Axial 70",
+   "abbr": "",
+   "chassis": ""
+  },
+  "Berkhof Excellence 2000HD": {
+   "body": "Berkhof Excellence 2000HD",
+   "abbr": "",
+   "chassis": ""
+  },
+  "Berkhof Excellence 2000HL": {
+   "body": "Berkhof Excellence 2000HL",
+   "abbr": "",
+   "chassis": ""
+  },
+  "BN PCC": {
+   "body": "PCC",
+   "abbr": "PCC",
+   "chassis": ""
+  },
+  "DAB": {
+   "body": "DAB",
+   "abbr": "DAB",
+   "chassis": ""
+  },
+  "Den Oudsten": {
+   "body": "Den Oudsten",
+   "abbr": "",
+   "chassis": ""
+  },
+  "Ebusco 2.2 18m": {
+   "body": "Ebusco 2.2 18m",
+   "abbr": "Eb2.2G",
+   "chassis": ""
+  },
+  "Irisbus Arway 15": {
+   "body": "Irisbus Arway 15",
+   "abbr": "15",
+   "chassis": ""
+  },
+  "Irisbus Crossway LE 12M": {
+   "body": "Irisbus Crossway LE 12",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "IVECO Crossway 12M": {
+   "body": "IVECO Crossway 12",
+   "abbr": "Xwy",
+   "chassis": ""
+  },
+  "IVECO Urbanway 12": {
+   "body": "IVECO Urbanway 12",
+   "abbr": "Uwy",
+   "chassis": ""
+  },
+  "IVECO Urbanway 18 H": {
+   "body": "IVECO Urbanway 18 H",
+   "abbr": "Uwy",
+   "chassis": ""
+  },
+  "Jonckheere": {
+   "body": "Jonckheere",
+   "abbr": "O1117",
+   "chassis": "O1117L"
+  },
+  "Jonckheere Arrow 70": {
+   "body": "Jonckheere Arrow 70",
+   "abbr": "",
+   "chassis": "B12B"
+  },
+  "Jonckheere Transit 2000 Midi": {
+   "body": "Jonckheere Transit 2000 Midi",
+   "abbr": "A35",
+   "chassis": "A35"
+  },
+  "Jonckheere Transit 2000G": {
+   "body": "Jonckheere Transit 2000G",
+   "abbr": "Jon G",
+   "chassis": "Jonckheere 129"
+  },
+  "Jonckheere Tricity": {
+   "body": "Jonckheere Tricity",
+   "abbr": "B10L",
+   "chassis": "B10L"
+  },
+  "Joost": {
+   "body": "Joost",
+   "abbr": "Joost",
+   "chassis": ""
+  },
+  "Joost Evidence": {
+   "body": "Joost Evidence",
+   "abbr": "Evidence",
+   "chassis": ""
+  },
+  "MAN 196 SD200 electric": {
+   "body": "MAN 196 SD200 electric",
+   "abbr": "SD0",
+   "chassis": ""
+  },
+  "MB Citaro Ü C2": {
+   "body": "MB Citaro Ü C2",
+   "abbr": "C2",
+   "chassis": ""
+  },
+  "MB Intouro": {
+   "body": "MB Intouro",
+   "abbr": "Intouro",
+   "chassis": ""
+  },
+  "MB O 305": {
+   "body": "MB O305",
+   "abbr": "O305",
+   "chassis": ""
+  },
+  "MB O 405": {
+   "body": "MB O405",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "MB Sprinter 514CDi": {
+   "body": "MB Sprinter 514CDi",
+   "abbr": "Spr",
+   "chassis": ""
+  },
+  "Mercedes-Benz Integro II": {
+   "body": "MB Integro II",
+   "abbr": "",
+   "chassis": ""
+  },
+  "Mercedes-Benz O345 Ü": {
+   "body": "MB O345 Ü",
+   "abbr": "O345",
+   "chassis": ""
+  },
+  "Mercedes-Benz O405N2": {
+   "body": "MB O405N2",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro Facelift K": {
+   "body": "MB C1.5 K",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Mercedes-Benz O530 Citaro Facelift LE Ü": {
+   "body": "MB C1.5 LE Ü",
+   "abbr": "C1.5",
+   "chassis": ""
+  },
+  "Mercedes-Benz O580 Travego I 15RHD": {
+   "body": "MB O580 Travego I 15RHD",
+   "abbr": "O580",
+   "chassis": ""
+  },
+  "Mercedes-Benz Sprinter 513CDI": {
+   "body": "MB Sprinter 513CDI",
+   "abbr": "Sprinter",
+   "chassis": ""
+  },
+  "Mercedes-Benz Sprinter 515CDI": {
+   "body": "MB Sprinter 515CDI",
+   "abbr": "Sprinter",
+   "chassis": ""
+  },
+  "Mercedes-Benz Tourismo II 15RHD": {
+   "body": "MB Tourismo II 15RHD",
+   "abbr": "",
+   "chassis": ""
+  },
+  "Neoplan N4014NF": {
+   "body": "Neoplan N4014NF",
+   "abbr": "N4014",
+   "chassis": ""
+  },
+  "O305": {
+   "body": "MB O305",
+   "abbr": "O305",
+   "chassis": ""
+  },
+  "O405GN2": {
+   "body": "O405GN2",
+   "abbr": "O405",
+   "chassis": ""
+  },
+  "Scania Citywide I LFA": {
+   "body": "Scania Citywide I LFA",
+   "abbr": "Ctw",
+   "chassis": ""
+  },
+  "SCANIA Citywide LFA": {
+   "body": "SCANIA Citywide LFA",
+   "abbr": "Ctw",
+   "chassis": ""
+  },
+  "Scania OmniLink II": {
+   "body": "Scania OmniLink II",
+   "abbr": "Omnilink",
+   "chassis": ""
+  },
+  "Scania Touring HD (Higer A80T)": {
+   "body": "Scania Touring",
+   "abbr": "A80T",
+   "chassis": ""
+  },
+  "Setra S140": {
+   "body": "Setra S140",
+   "abbr": "S140",
+   "chassis": ""
+  },
+  "Setra S316HDS": {
+   "body": "Setra S316HDS",
+   "abbr": "S316",
+   "chassis": ""
+  },
+  "Van Hool": {
+   "body": "Van Hool",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool A280": {
+   "body": "Van Hool A280",
+   "abbr": "A280",
+   "chassis": ""
+  },
+  "Van Hool AU124": {
+   "body": "Van Hool AU124",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool AU138": {
+   "body": "Van Hool AU138",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool EX17H": {
+   "body": "Van Hool EX17H",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool New A300 Hyb": {
+   "body": "Van Hool New A300 H",
+   "abbr": "A300",
+   "chassis": ""
+  },
+  "Van Hool T816 Altano Royal": {
+   "body": "Van Hool T816 Altano Royal",
+   "abbr": "VH",
+   "chassis": ""
+  },
+  "Van Hool T9 Alizée 361NA": {
+   "body": "Van Hool T9 Alizée 361NA",
+   "abbr": "VH",
+   "chassis": "B12"
+  },
+  "VDL Citea II SLFA-180 Hybrid": {
+   "body": "VDL Citea 2 SLFA-180 H",
+   "abbr": "SLFA",
+   "chassis": ""
+  },
+  "VDL Citea II SLFA-180.310": {
+   "body": "VDL Citea 2 SLFA-180.310",
+   "abbr": "SLFA",
+   "chassis": ""
+  },
+  "VDL Citea SLF": {
+   "body": "VDL Citea 2 SLF",
+   "abbr": "SLF",
+   "chassis": ""
+  },
+  "VDL Citea SLF Hybrid": {
+   "body": "VDL Citea 2 SLF H",
+   "abbr": "SLF",
+   "chassis": ""
+  },
+  "VDL Jonckheere JSD-134": {
+   "body": "Jonckheere JSD-134",
+   "abbr": "",
+   "chassis": "VDL SBR4000 6x2"
+  },
+  "VDL MidEuro": {
+   "body": "VDL MidEuro",
+   "abbr": "MidiEuro",
+   "chassis": ""
+  },
+  "VOLVO 7900EA": {
+   "body": "VOLVO 7900EA",
+   "abbr": "V79",
+   "chassis": ""
+  }
+ }
+}
