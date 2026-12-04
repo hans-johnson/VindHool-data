@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F2F3F5">
 <title>VindHool</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VindHool">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
@@ -2604,6 +2611,13 @@ function isQuickTap(maxMs) {
   if (tapType === 'mouse') return true;   // 鼠标按住不动不算拖动意图，保留原行为
   return Date.now() - tapDownAt <= (maxMs || QUICK_TAP_MS);
 }
+/* 最近一次「真实短点」的时间：只有短点后极短时间内到达的数据才允许把抽屉自动顶起来。
+   拖动地图、长按准备拖动、定时刷新引起的重绘都不算，避免底栏无故弹起。 */
+let lastQuickTapAt = 0;
+document.addEventListener('pointerup', (e) => {
+  if (!e.isPrimary || !tapDownAt) return;
+  if (!tapMoved && Date.now() - tapDownAt <= QUICK_TAP_MS) lastQuickTapAt = Date.now();
+}, true);
 /* 地图标记（站点圆点/站名标签）点开的统一入口。
    地图的 click 事件在命中标记时会被 Leaflet 拦下、不走 map.on('click')，
    所以拖动结束后补发的 click 只要落在标记上，就能绕过 inspectMapAt 里的静默判断，
@@ -7912,8 +7926,12 @@ function initDrawer() {
        drawerCount 会算出 0；以前这里会把刚弹起的站点面板立刻压回收起态，
        表现就是「点车站菜单不弹」。所以详情视图不做「空内容就收起」的判断。 */
     const detail = !!(current && /^(stop|line|vehLine|model|cluster|vehicle)$/.test(String(current.kind || '')));
-    // 用户手动收起后，刷新/数据更新重绘内容不得再把抽屉弹开
-    if (n && $('drawer').dataset.h === '0' && !drawerUserCollapsed) setDrawer(1);
+    /* 用户手动收起后，刷新/数据更新重绘内容不得再把抽屉弹开。
+       只有「刚刚发生过一次真实短点」或搜索面板打开时才允许自动展开；
+       拖动地图、长按、定时刷新引起的重绘一律只更新内容、不改高度。 */
+    const searching = document.body.classList.contains('searching');
+    const justTapped = Date.now() - lastQuickTapAt < 1200;
+    if (n && $('drawer').dataset.h === '0' && !drawerUserCollapsed && (searching || justTapped)) setDrawer(1);
     else if (!n && $('drawer').dataset.h !== '0' && !detail) setDrawer(0);
     else setDrawer($('drawer').dataset.h);
   });
@@ -8836,6 +8854,14 @@ function toggleLightBtn() {
   const timeEl = document.getElementById('light-now');
   if (timeEl) timeEl.addEventListener('click', () => setLighting(false));
 })();
+
+/* PWA：注册 Service Worker（https 或本地 localhost；file:// 预览不注册） */
+const pwaSecure = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+if ('serviceWorker' in navigator && pwaSecure) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' }).catch(function () {});
+  });
+}
 </script>
 </body>
 </html>

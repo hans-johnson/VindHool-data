@@ -1,8 +1,20 @@
-// VindHool 网页入口：Basic Auth + 流式转发 GitHub 上的最新 index.html
+// VindHool 网页入口：Basic Auth + 从 GitHub 取最新页面/PWA 静态资源
 // Worker secrets：BASIC_USER、BASIC_PASS、APP_KEY（App 内嵌，用于跳过密码框）
 
-const RAW_URL = 'https://raw.githubusercontent.com/hans-johnson/VindHool-data/main/www/index.html';
+const RAW_BASE = 'https://raw.githubusercontent.com/hans-johnson/VindHool-data/main/www/';
 const REALM = 'VindHool';
+
+const HTML = { file: 'index.html', type: 'text/html; charset=utf-8', cache: 'public, max-age=600' };
+const STATIC = {
+  '/manifest.webmanifest': { file: 'manifest.webmanifest', type: 'application/manifest+json; charset=utf-8', cache: 'public, max-age=600' },
+  '/sw.js': { file: 'sw.js', type: 'text/javascript; charset=utf-8', cache: 'no-cache', sw: true },
+  '/icon-192.png': { file: 'icon-192.png', type: 'image/png', cache: 'public, max-age=86400' },
+  '/icon-512.png': { file: 'icon-512.png', type: 'image/png', cache: 'public, max-age=86400' },
+  '/icon-maskable-512.png': { file: 'icon-maskable-512.png', type: 'image/png', cache: 'public, max-age=86400' },
+  '/apple-touch-icon.png': { file: 'apple-touch-icon.png', type: 'image/png', cache: 'public, max-age=86400' },
+  '/favicon.png': { file: 'favicon.png', type: 'image/png', cache: 'public, max-age=86400' },
+  '/favicon.ico': { file: 'favicon.png', type: 'image/png', cache: 'public, max-age=86400' },
+};
 
 function unauthorized() {
   return new Response('Authentication required', {
@@ -26,26 +38,41 @@ function isAuthorized(request, env) {
   return safeEqual(request.headers.get('Authorization') || '', expected);
 }
 
+async function upstream(file, cacheTtl) {
+  return fetch(RAW_BASE + file, {
+    headers: { 'User-Agent': 'vinhool-worker' },
+    cf: { cacheEverything: true, cacheTtl },
+  });
+}
+
+async function serve(request, meta) {
+  try {
+    const res = await upstream(meta.file, meta.sw ? 60 : 600);
+    if (!res.ok) {
+      return new Response(`上游取文件失败：HTTP ${res.status}`, { status: 502 });
+    }
+    const headers = new Headers();
+    headers.set('Content-Type', meta.type);
+    headers.set('Cache-Control', meta.cache);
+    headers.set('X-Content-Type-Options', 'nosniff');
+    if (meta.sw) headers.set('Service-Worker-Allowed', '/');
+    const body = request.method === 'HEAD' ? null : res.body;
+    return new Response(body, { status: 200, headers });
+  } catch (e) {
+    return new Response(`worker error: ${e && e.message ? e.message : String(e)}`, { status: 500 });
+  }
+}
+
 export default {
   async fetch(request, env) {
     if (!isAuthorized(request, env)) return unauthorized();
-    try {
-      const upstream = await fetch(RAW_URL, {
-        headers: { 'User-Agent': 'vinhool-worker' },
-        cf: { cacheEverything: true, cacheTtl: 300 },
-      });
-      if (!upstream.ok) {
-        return new Response(`上游取页失败：HTTP ${upstream.status}`, { status: 502 });
-      }
-      const headers = new Headers();
-      headers.set('Content-Type', 'text/html; charset=utf-8');
-      headers.set('Cache-Control', 'public, max-age=600');
-      headers.set('X-Robots-Tag', 'noindex, nofollow');
-      headers.set('X-Content-Type-Options', 'nosniff');
-      const body = request.method === 'HEAD' ? null : upstream.body;
-      return new Response(body, { status: 200, headers });
-    } catch (e) {
-      return new Response(`worker error: ${e && e.message ? e.message : String(e)}`, { status: 500 });
-    }
+    const path = new URL(request.url).pathname;
+    if (path === '/' || path === '/index.html') return serve(request, HTML);
+    const meta = STATIC[path];
+    if (meta) return serve(request, meta);
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' },
+    });
   },
 };
