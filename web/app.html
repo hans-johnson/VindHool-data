@@ -2352,6 +2352,7 @@ function ensureMap() {
   map.on('dragstart zoomstart', () => { geoFollow = false; geoWantCenter = false; muteMapClick(450); });
   map.on('dragend zoomend', () => muteMapClick(900));
   map.on('click', (e) => {
+    if (!isQuickTap()) return;    // 按住不动/拖动后补发的 click 不算点击
     const t = e.originalEvent && e.originalEvent.target;
     // 点在车辆/站点标记或弹窗上时仍走原有逻辑
     if (t && t.closest && t.closest('.leaflet-marker-icon,.leaflet-popup,.leaflet-tooltip,.leaflet-control')) return;
@@ -2584,6 +2585,25 @@ function fetchPhoton(at, token) {
    inspectMapAt 在窗口内直接忽略。 */
 let mapMuteUntil = 0;
 function muteMapClick(ms) { mapMuteUntil = Date.now() + (ms || 450); }
+/* 触屏短点判定：手指按下后必须在 QUICK_TAP_MS 内抬起、且几乎没移动，才算一次「点击」。
+   按住不动（通常是在准备拖动地图）或按住超过阈值，一律不当作点击，
+   避免一碰屏幕底部菜单就弹起。 */
+const QUICK_TAP_MS = 250;
+let tapDownAt = 0, tapDownX = 0, tapDownY = 0, tapMoved = false, tapType = '';
+document.addEventListener('pointerdown', (e) => {
+  if (!e.isPrimary) return;
+  tapDownAt = Date.now(); tapDownX = e.clientX; tapDownY = e.clientY; tapMoved = false; tapType = e.pointerType || '';
+}, true);
+document.addEventListener('pointermove', (e) => {
+  if (!e.isPrimary || !tapDownAt) return;
+  if (Math.abs(e.clientX - tapDownX) + Math.abs(e.clientY - tapDownY) > 12) tapMoved = true;
+}, true);
+document.addEventListener('pointercancel', () => { tapMoved = true; }, true);
+function isQuickTap(maxMs) {
+  if (!tapDownAt || tapMoved) return false;
+  if (tapType === 'mouse') return true;   // 鼠标按住不动不算拖动意图，保留原行为
+  return Date.now() - tapDownAt <= (maxMs || QUICK_TAP_MS);
+}
 /* 地图标记（站点圆点/站名标签）点开的统一入口。
    地图的 click 事件在命中标记时会被 Leaflet 拦下、不走 map.on('click')，
    所以拖动结束后补发的 click 只要落在标记上，就能绕过 inspectMapAt 里的静默判断，
@@ -2591,6 +2611,7 @@ function muteMapClick(ms) { mapMuteUntil = Date.now() + (ms || 450); }
    这里补一道同样的静默检查；正常点站（非静默期）不受影响。 */
 function openStopPanelFromMap(st) {
   if (Date.now() < mapMuteUntil) return;
+  if (!isQuickTap()) return;      // 按住/拖动中不弹底栏
   openStopPanel(st);
 }
 /* 抽屉里任何一次点按都开静默窗口：搜索结果被点掉/重排后，浏览器补发的 click
@@ -4040,6 +4061,7 @@ function bindTapFallback(mk, fn) {
     if (!down) return;
     down = false;
     if (moved) { moved = false; return; }
+    if (!isQuickTap()) return;
     fn();
   });
 }
@@ -4088,6 +4110,7 @@ function bindPinEvents(p) {
     if (!down) return;
     down = false;
     if (moved) { moved = false; return; }
+    if (!isQuickTap()) return;
     lastTap = Date.now();
     fire();
   });
@@ -4095,6 +4118,7 @@ function bindPinEvents(p) {
     e.stopPropagation();            // 不让地图 click 清掉整条线路叠加层
     if (Date.now() - lastTap < 500) { lastTap = 0; return; }
     if (moved) { moved = false; return; }
+    if (!isQuickTap()) return;
     fire();
   });
 }
@@ -7694,7 +7718,7 @@ function initTopBar() {
   let pd = null, handledAt = 0;
   btn.addEventListener('pointerdown', (e) => {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
-    pd = { x: e.clientX, y: e.clientY };
+    pd = { x: e.clientX, y: e.clientY, t: Date.now() };
     btn.classList.add('press');
   });
   const endPress = (e) => {
@@ -7702,8 +7726,10 @@ function initTopBar() {
     if (!pd) return;
     const dx = (e.clientX == null ? pd.x : e.clientX) - pd.x;
     const dy = (e.clientY == null ? pd.y : e.clientY) - pd.y;
+    const held = Date.now() - (pd.t || 0);
     pd = null;
     if (Math.sqrt(dx * dx + dy * dy) > 14) return;   // 超过阈值算拖动，不切换
+    if (held > 300) return;                          // 按住太久（多半是在拖动地图）不算点击
     handledAt = Date.now();
     toggleMoreSheet();
   };
