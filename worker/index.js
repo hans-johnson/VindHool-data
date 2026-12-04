@@ -39,7 +39,7 @@ export default {
       }
       const headers = new Headers();
       headers.set('Content-Type', 'text/html; charset=utf-8');
-      headers.set('Cache-Control', 'no-store');
+      headers.set('Cache-Control', 'public, max-age=600');
       headers.set('X-Robots-Tag', 'noindex, nofollow');
       headers.set('X-Content-Type-Options', 'nosniff');
       const body = request.method === 'HEAD' ? null : upstream.body;
