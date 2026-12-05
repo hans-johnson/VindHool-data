@@ -48,6 +48,9 @@ jobs:
             node tools/update.mjs fleet:full
           fi
 
+      - name: Build model index
+        run: node tools/build-model-index.mjs
+
       - name: Build and verify
         run: |
           node tools/update.mjs build
